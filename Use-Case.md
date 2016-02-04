@@ -52,7 +52,20 @@ Alkuperäinen lähde: wikipedia.org
 5.1a Lukee QR koodin älypuhelimella.  
 5.1b Syöttää CD-avaimen koneella ja autentikoi itsensä siten.  
 5.2a Avain oikein, yhteys muodostettu.   
-5.2b Avain väärin. Ruudulle tulee virheilmoitus ja kenttä tyhjenee. (Poikkeus)  
+5.2b Avain väärin. Ruudulle tulee virheilmoitus ja kenttä tyhjenee. (Poikkeus)
+
+![](https://www.lucidchart.com/publicSegments/view/341352ca-ae33-4fe4-90c4-689864808583/image.png)
+1. Kun käyttäjä on saanut yhteyden PetCapsuleen, järjestelmä uudelleenohjaa hänet kirjautumissivulle.
+2. Käyttäjä täyttää lomakkeen.  
+2.1. Nimet.
+2.2. Salasana PetCapsulelle.
+2.2. Lemmikin nimi ja laji.  
+2.3. Osoite.  
+2.4. Puhelinnumero.  
+2.5. Sähköpostiosoite.  
+2.6. Luottokortin numero.
+3.a. Palvelin tallentaa täytetyt tiedot.
+3.b. Pakollinen kenttä puuttuu. Sivu näyttää punaisella puuttuvat kohdat. Palaa kohtaan 2.
 
 ### Poikkeukset
 

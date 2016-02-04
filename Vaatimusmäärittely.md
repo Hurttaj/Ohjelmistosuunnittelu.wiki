@@ -128,21 +128,21 @@ ohjelmiston osa-alueita/lohkoja?
 <!---### Asiakaspolku käytöönotto [asiakasprofiili_1] näkökulmasta--->
 ###Käyttöönotto
 ![](https://www.lucidchart.com/publicSegments/view/c1f5bc22-4b61-42fc-ab1a-d69da7d1d437/image.png)
-* lorem ipsum
-* Blue Print-kuva ?
+<!---* lorem ipsum
+* Blue Print-kuva ?--->
 
 
 <!---### Asiakaspolku tuotteen takuukorjaus [asiakasprofiili_2] näkökulmasta--->
 ###Videopuheluyhteyden otto
 ![](http://i.imgur.com/BKbIlbc.png)
-* lorem ipsum
-* Blue Print-kuva ?
+<!---* lorem ipsum
+* Blue Print-kuva ?--->
 
 <!---### Asiakaspolku tuotten uudelleenasennus [asiakasprofiili_3] näkökulmasta--->
 ###Pet Capsulen kontrollointi
 ![](https://www.lucidchart.com/publicSegments/view/39a532f0-f873-4ecf-9139-95e055932390/image.png)
-* lorem ipsum
-* Blue Print-kuva ?
+<!---* lorem ipsum
+* Blue Print-kuva ?--->
 
 
 ## Tärkeimmät piirteet/ominaisuudet (Features)

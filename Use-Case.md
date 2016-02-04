@@ -42,22 +42,29 @@ Alkuperäinen lähde: wikipedia.org
 
 ### Käyttötapauksen kuvaus
 
-  * 1	Esim. Käsittelijä syöttää ja tallentaa asiakkaan uudet osoitetiedot järjestelmään.
-  * 2	Esim. Järjestelmä tarkistaa osoitetietojen oikeellisuuden (muodollinen tarkistus).
-  * 3	Esim.Järjestelmä hakee yleisrekisterijärjestelmästä (esim VTJ) asiakkaan osoitetiedot. Järjestelmä vertailee osoitetietoja.
-(P1)
-  * 4	Esim. Järjestelmä tallentaa hyväksytyt osoitetiedot kantaan ja ilmoittaa käyttäjälle tietojen tallennuksen onnistumisesta.
-  * 5	
+![](https://www.lucidchart.com/publicSegments/view/7c0ead61-b315-4338-91ed-f8d0790b9ad4/image.png)
+
+  1. Painaa virtanappia
+2. Valitsee langattoman verkon listasta.
+3. Syöttää verkon salasanan
+4. Käynnistää tietokoneen tai älypuhelimen tai tabletin
+5. Käyttäjä ottaa yhteyden verkossa olevaan PetCapsuleen
+5.1a Lukee QR koodin älypuhelimella
+5.1b Syöttää CD-avaimen koneella ja autentikoi itsensä siten
+5.2a Avain oikein, yhteys muodostettu 
+5.2b Avain väärin. Ruudulle tulee virheilmoitus ja kenttä tyhjenee. (Poikkeus)
 
 ### Poikkeukset
  
-   * P1	
+   * P1
+![](https://www.lucidchart.com/publicSegments/view/ec888495-2aab-415e-97eb-477073d5331a/image.png)	
 
-Esim. P1 Järjestelmä ilmoittaa käyttäjälle, että tiedoissa on eroja. Järjestelmä näyttää käyttäjän syöttämät ja yleisrekisterijärjestelmästä saadut tiedot rinnakkain käsittelijän ruudulla.
-HUOM! Poikkeukset numeroidaan ja kukin sijoitetaan omaan ”lokeroon” ”, jotta niihin voidaan viitata tekstikuvauksesta.(Esim. P1) 
-Poikkeukseen kirjoitetaan vain poikkeus, ei tilannetta/käsittelysääntöä, joka johtaa poikkeukseen, ne on kirjoitettu tekstikuvaukseen tai tarvittaessa käsittelysääntöön. 
+1a. Katsoo laatikon kyljestä PetCapsulen tukipalvelunumeron.
+1b. Hakee PetCapsulen verkkosivulta tukipalvelunumeron.
+2. Käyttäjältä pyydetään sarjanumero ja muutamia yhteystietoja
+3. Tukipalvelu generoi uuden avaimen ja lähettää sen käyttäjän ilmoittamaan paikkaan (tekstiviesti, sähköposti).
+4. Aktivoi laitteen uudella avaimella (UseCase2, kohta 5)
 
-Oletusarvoisesti käyttötapauksen suoritus keskeytyy poikkeukseen. Jos ei, siitä on mainittava.
 
   * P2	
 	

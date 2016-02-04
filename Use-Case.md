@@ -63,9 +63,9 @@ Alkuperäinen lähde: wikipedia.org
 2.3. Osoite.  
 2.4. Puhelinnumero.  
 2.5. Sähköpostiosoite.  
-2.6. Luottokortin numero.
-3.a. Palvelin tallentaa täytetyt tiedot.
-3.b. Pakollinen kenttä puuttuu. Sivu näyttää punaisella puuttuvat kohdat. Palaa kohtaan 2.
+2.6. Luottokortin numero.  
+3.a. Palvelin tallentaa täytetyt tiedot.  
+3.b. Pakollinen kenttä puuttuu. Sivu näyttää punaisella puuttuvat kohdat. Palaa kohtaan 2.  
 
 ### Poikkeukset
 

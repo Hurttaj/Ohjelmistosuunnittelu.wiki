@@ -44,7 +44,7 @@ Alkuperäinen lähde: wikipedia.org
 
 ![](https://www.lucidchart.com/publicSegments/view/7c0ead61-b315-4338-91ed-f8d0790b9ad4/image.png)
 
-  1. Painaa virtanappia
+1. Painaa virtanappia
 2. Valitsee langattoman verkon listasta.  
 3. Syöttää verkon salasanan.  
 4. Käynnistää tietokoneen tai älypuhelimen tai tabletin.  

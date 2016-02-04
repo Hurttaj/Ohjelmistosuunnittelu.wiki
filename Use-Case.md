@@ -55,8 +55,7 @@ Alkuperäinen lähde: wikipedia.org
 5.2b Avain väärin. Ruudulle tulee virheilmoitus ja kenttä tyhjenee. (Poikkeus)  
 
 ### Poikkeukset
- 
-   * P1
+
 ![](https://www.lucidchart.com/publicSegments/view/ec888495-2aab-415e-97eb-477073d5331a/image.png)	
 
 1a. Katsoo laatikon kyljestä PetCapsulen tukipalvelunumeron.  
@@ -65,8 +64,6 @@ Alkuperäinen lähde: wikipedia.org
 3. Tukipalvelu generoi uuden avaimen ja lähettää sen käyttäjän ilmoittamaan paikkaan (tekstiviesti, sähköposti).  
 4. Aktivoi laitteen uudella avaimella (UseCase2, kohta 5).  
 
-
-  * P2	
 	
 ### Lopputulos	
 

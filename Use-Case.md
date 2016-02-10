@@ -104,7 +104,7 @@ Esim. Muutoksia tehdään n.100/päivässä
 0.Palvelu on jo otettu käyttöön
 
 1. Käyttäjä avaa palvelun
-1.a. Palvelu ei ole käytettävissä, näytetään virheilmoitus (poikkeus)
+1a. Palvelu ei ole käytettävissä, näytetään virheilmoitus (poikkeus)
 2. Käyttäjä syöttää tunnukset
 2.1. Palvelu tarkistee, ovatko tunnukset oikeat
 2.2a. Tunnukset ovat oikeat, ja palveluun kirjaudutaan
@@ -133,6 +133,6 @@ Esim. Muutoksia tehdään n.100/päivässä
 
 1. Käyttäjä ottaa yhteyttä tukeen
 2. Tuki pyytää käyttäjältä tietoja viasta, kuten virhekoodin
-3.a. Tuki auttaa käyttäjää korjaamaan ongelman itse
-3.b. Tuki korjaa ongelman
-3.c. Tuki lähettää huoltomiehen korjaamaan ongelman
+3a. Tuki auttaa käyttäjää korjaamaan ongelman itse
+3b. Tuki korjaa ongelman
+3c. Tuki lähettää huoltomiehen korjaamaan ongelman

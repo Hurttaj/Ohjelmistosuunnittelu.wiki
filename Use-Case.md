@@ -119,6 +119,7 @@ Esim. Muutoksia tehdään n.100/päivässä
 
 ### 2. Miten puhelu muodostetaan
 ![](https://www.lucidchart.com/publicSegments/view/86647c74-af5d-4422-9aa8-c4833bd662d1/image.png)
+
 0.Palvelu on jo otettu käyttöön
 
 1.Puhelun kohde valitaan

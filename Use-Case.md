@@ -99,7 +99,7 @@ Esim. Muutoksia tehdään n.100/päivässä
 3. Mitä tehdään jos puhelussa on virhe
 
 ### 1. Miten palveluun kirjaudutaan puhelua varten
-![](https://www.lucidchart.com/publicSegments/view/b043c056-08c7-430a-8ced-80aa953d24c9/image.png)
+![](https://www.lucidchart.com/publicSegments/view/757b5a33-306b-4c27-adc4-143b2d1ac68a/image.png)
 (0. Palvelu on jo otettu käyttöön)
 1. Käyttäjä avaa palvelun
 1a. Palvelu ei ole käytettävissä, näytetään virheilmoitus (poikkeus)
@@ -110,6 +110,22 @@ Esim. Muutoksia tehdään n.100/päivässä
 2.2c. Kirjautuminen ei onnistu, näytetään virheilmoitus
 
 ### 2. Miten puhelu muodostetaan
-
+![](https://www.lucidchart.com/publicSegments/view/86647c74-af5d-4422-9aa8-c4833bd662d1/image.png)
+1. Puhelun kohde valitaan
+1.1. Tarkistetaan, onko käyttäjällä oikeus puheluun kohteen kanssa
+1.2a. Käyttäjällä on oikeus puheluun
+1.2b. Käyttäjällä ei ole oikeutta puheluun, yhteyttä ei muodosteta, näytetään virheilmoitus, ja istunto lopetetaan (poikkeus)
+2. Puhelu aloitetaan
+3. Capsulen asukin kanssa keskustellaan
+4. Käyttäjä lopettaa puhelun
+####Poikkeus:
+1-3: Jos yhteydessä on häiriö, näytetään virheilmoitus ja lopetetaan istunto
 
 ### 3. Mitä tehdään jos puhelussa on virhe
+![](https://www.lucidchart.com/publicSegments/view/e4d74bcd-743f-4f15-9b46-e13c65286c21/image.png)
+(0. Puhelussa on tapahtunut virhe)
+1. Käyttäjä ottaa yhteyttä tukeen
+2. Tuki pyytää käyttäjältä tietoja viasta, kuten virhekoodin
+3a. Tuki auttaa käyttäjää korjaamaan ongelman itse
+3b. Tuki korjaa ongelman
+3c. Tuki lähettää huoltomiehen korjaamaan ongelman

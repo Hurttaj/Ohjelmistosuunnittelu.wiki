@@ -100,6 +100,7 @@ Esim. Muutoksia tehdään n.100/päivässä
 
 ### 1. Miten palveluun kirjaudutaan puhelua varten
 ![](https://www.lucidchart.com/publicSegments/view/757b5a33-306b-4c27-adc4-143b2d1ac68a/image.png)
+
 (0. Palvelu on jo otettu käyttöön)
 1. Käyttäjä avaa palvelun
 1a. Palvelu ei ole käytettävissä, näytetään virheilmoitus (poikkeus)
@@ -123,6 +124,7 @@ Esim. Muutoksia tehdään n.100/päivässä
 
 ### 3. Mitä tehdään jos puhelussa on virhe
 ![](https://www.lucidchart.com/publicSegments/view/e4d74bcd-743f-4f15-9b46-e13c65286c21/image.png)
+
 (0. Puhelussa on tapahtunut virhe)
 1. Käyttäjä ottaa yhteyttä tukeen
 2. Tuki pyytää käyttäjältä tietoja viasta, kuten virhekoodin

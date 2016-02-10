@@ -101,7 +101,8 @@ Esim. Muutoksia tehdään n.100/päivässä
 ### 1. Miten palveluun kirjaudutaan puhelua varten
 ![](https://www.lucidchart.com/publicSegments/view/757b5a33-306b-4c27-adc4-143b2d1ac68a/image.png)
 
-"0. Palvelu on jo otettu käyttöön"
+0.Palvelu on jo otettu käyttöön
+
 1. Käyttäjä avaa palvelun
 1a Palvelu ei ole käytettävissä, näytetään virheilmoitus (poikkeus)
 2. Käyttäjä syöttää tunnukset
@@ -112,7 +113,8 @@ Esim. Muutoksia tehdään n.100/päivässä
 
 ### 2. Miten puhelu muodostetaan
 ![](https://www.lucidchart.com/publicSegments/view/86647c74-af5d-4422-9aa8-c4833bd662d1/image.png)
-"0. Palvelu on jo otettu käyttöön"
+0.Palvelu on jo otettu käyttöön
+
 1. Puhelun kohde valitaan
 1.1. Tarkistetaan, onko käyttäjällä oikeus puheluun kohteen kanssa
 1.2a Käyttäjällä on oikeus puheluun
@@ -130,6 +132,6 @@ Esim. Muutoksia tehdään n.100/päivässä
 
 1. Käyttäjä ottaa yhteyttä tukeen
 2. Tuki pyytää käyttäjältä tietoja viasta, kuten virhekoodin
-3a. Tuki auttaa käyttäjää korjaamaan ongelman itse
-3b. Tuki korjaa ongelman
-3c. Tuki lähettää huoltomiehen korjaamaan ongelman
+3.a. Tuki auttaa käyttäjää korjaamaan ongelman itse
+3.b. Tuki korjaa ongelman
+3.c. Tuki lähettää huoltomiehen korjaamaan ongelman

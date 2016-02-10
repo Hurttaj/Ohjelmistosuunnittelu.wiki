@@ -129,6 +129,6 @@ Esim. Muutoksia tehdään n.100/päivässä
 0.Puhelussa on tapahtunut virhe
 1. Käyttäjä ottaa yhteyttä tukeen
 2. Tuki pyytää käyttäjältä tietoja viasta, kuten virhekoodin
-3a Tuki auttaa käyttäjää korjaamaan ongelman itse
-3b Tuki korjaa ongelman
-3c Tuki lähettää huoltomiehen korjaamaan ongelman
+3a. Tuki auttaa käyttäjää korjaamaan ongelman itse
+3b. Tuki korjaa ongelman
+3c. Tuki lähettää huoltomiehen korjaamaan ongelman

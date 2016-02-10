@@ -104,7 +104,7 @@ Esim. Muutoksia tehdään n.100/päivässä
 0.Palvelu on jo otettu käyttöön
 
 1. Käyttäjä avaa palvelun
-1a Palvelu ei ole käytettävissä, näytetään virheilmoitus (poikkeus)
+1.a Palvelu ei ole käytettävissä, näytetään virheilmoitus (poikkeus)
 2. Käyttäjä syöttää tunnukset
 2.1 Palvelu tarkistee, ovatko tunnukset oikeat
 2.2a Tunnukset ovat oikeat, ja palveluun kirjaudutaan
@@ -122,6 +122,7 @@ Esim. Muutoksia tehdään n.100/päivässä
 2. Puhelu aloitetaan
 3. Capsulen asukin kanssa keskustellaan
 4. Käyttäjä lopettaa puhelun
+
 ####Poikkeus:
 1-3: Jos yhteydessä on häiriö, näytetään virheilmoitus ja lopetetaan istunto
 

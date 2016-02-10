@@ -91,3 +91,25 @@ v3
 Esim. Muutoksia tehdään n.100/päivässä
 
 ### Muuta	Kuvataan muita käyttötapaukseen liittyviä oleellisia tietoja, kuten avoimia asioita, viittauksia käytettäviin koodistoihin jne.
+
+##Puhelu
+
+1. Miten palveluun kirjaudutaan puhelua varten
+2. Miten puhelu muodostetaan
+3. Mitä tehdään jos puhelussa on virhe
+
+### 1. Miten palveluun kirjaudutaan puhelua varten
+![](https://www.lucidchart.com/publicSegments/view/b043c056-08c7-430a-8ced-80aa953d24c9/image.png)
+(0. Palvelu on jo otettu käyttöön)
+1. Käyttäjä avaa palvelun
+1a. Palvelu ei ole käytettävissä, näytetään virheilmoitus (poikkeus)
+2. Käyttäjä syöttää tunnukset
+2.1. Palvelu tarkistee, ovatko tunnukset oikeat
+2.2a. Tunnukset ovat oikeat, ja palveluun kirjaudutaan
+2.2b. Tunnukset ovat väärät, palveluun ei kirjauduta ja näytetään virheilmoitus (poikkeus)
+2.2c. Kirjautuminen ei onnistu, näytetään virheilmoitus
+
+### 2. Miten puhelu muodostetaan
+
+
+### 3. Mitä tehdään jos puhelussa on virhe

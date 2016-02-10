@@ -126,7 +126,7 @@ Esim. Muutoksia tehdään n.100/päivässä
 ### 3. Mitä tehdään jos puhelussa on virhe
 ![](https://www.lucidchart.com/publicSegments/view/e4d74bcd-743f-4f15-9b46-e13c65286c21/image.png)
 
-0. Puhelussa on tapahtunut virhe
+0.Puhelussa on tapahtunut virhe
 
 1. Käyttäjä ottaa yhteyttä tukeen
 2. Tuki pyytää käyttäjältä tietoja viasta, kuten virhekoodin

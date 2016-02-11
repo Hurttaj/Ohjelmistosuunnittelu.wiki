@@ -1,17 +1,17 @@
 ## Pet Capsulen vaatimusmäärittely
 
 Versio 0.1
-<!---
+
 ### Materiaalin luokittelu
 
-Salattu/Julkinen
+Julkinen
 
 ### Oikeudet
 
-Kuka omistaa dokumentin?
+Tämä dokumentin omistaa PetCapsule OY
 
 
-
+<!---
 ## Sisältö
 
 Sisällysluettelo ?

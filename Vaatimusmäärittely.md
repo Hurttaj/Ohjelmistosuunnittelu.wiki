@@ -70,6 +70,6 @@ Tämän dokumentin omistaa Oyj PetCapsule AB.
 
 ###Puhelu
 ![](https://www.lucidchart.com/publicSegments/view/35f461c3-9971-4224-b682-5e4ae6c05914/image.png)  
-1. Tapaus: Puhelu  
+1. Tapaus: Puhelu onnistuu 
 2. Tapaus: Puhelu katkeaa  
 [3. Tapaus: Puheluyhteyttä ei saada](https://github.com/Hurttaj/Ohjelmistosuunnittelu/wiki/K%C3%A4ytt%C3%B6tapaus:-Puheluyhteytt%C3%A4-ei-saada)  

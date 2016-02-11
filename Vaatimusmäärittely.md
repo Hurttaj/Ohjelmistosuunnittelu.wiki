@@ -1,7 +1,7 @@
 ## Pet Capsulen vaatimusmäärittely
 
-Dokumentin versionumero X.Y
-
+Versio 0.1
+<!---
 ### Materiaalin luokittelu
 
 Salattu/Julkinen
@@ -116,11 +116,11 @@ ohjelmiston osa-alueita/lohkoja?
   * Käyttöliittymät ?
   * Autentikointi ?
   * Laskutus ?
-
-## Tärkeimmät asiakaspolut (Customer Journey Maps) valituiden asiakasprofiilien näkökulmasta
+--->
+## Tärkeimmät asiakaspolut <!---(Customer Journey Maps) valituiden asiakasprofiilien näkökulmasta
 
   * Tarkennetaan kuvausta tehtävän mukaisesti ?
-
+--->
 <!---### Asiakaspolku käytöönotto [asiakasprofiili_1] näkökulmasta--->
 ###Käyttöönotto
 ![](https://www.lucidchart.com/publicSegments/view/c1f5bc22-4b61-42fc-ab1a-d69da7d1d437/image.png)
@@ -140,7 +140,7 @@ ohjelmiston osa-alueita/lohkoja?
 <!---* lorem ipsum
 * Blue Print-kuva ?--->
 
-
+<!---
 ## Tärkeimmät piirteet/ominaisuudet (Features)
 
   * Kirjataan tärkeimmät ominaisuudet
@@ -343,3 +343,4 @@ Toiminnallisuudet ja toteuttamisjärjestys
 # Lähteitä
 
   * https://fi.wikipedia.org/wiki/Ohjelmiston_vaatimusm%C3%A4%C3%A4rittely
+--->

@@ -23,16 +23,10 @@ Tämän dokumentin omistaa Oyj PetCapsule AB.
 
 ## Tärkeimmät piirteet/ominaisuudet (Features)
 
-  * Kirjataan tärkeimmät ominaisuudet
-  * Mitä ovat oleelliset ominaiduudet ?
-  * [Tsekkaa MVP - Minimum Viable Product Features](https://en.wikipedia.org/wiki/Minimum_viable_product)
+### Verkkosivut
 
-### Ominaisuus 1
-
-  * Kuvaus
-  * Ominaisuuteen liittyvät vaatimukset ?
-  * UI-Näkymä ?
-  * Testauksessa huomioitavaa
+  * Palvelulla on oltava verkkosivut avoimessa verkossa.
+  * 
 
 ### Ominaisuus 2
 

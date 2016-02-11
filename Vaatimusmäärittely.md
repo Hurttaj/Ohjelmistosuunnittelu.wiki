@@ -247,7 +247,7 @@ Esim. Muutoksia tehdään n.100/päivässä
 
 1. Käyttäjä avaa palvelun  
 
-1a. Palvelu ei ole käytettävissä, näytetään virheilmoitus (poikkeus)  
+1a. Palvelu ei ole käytettävissä, näytetään virheilmoitus (poikkeus)    
 
 2. Käyttäjä syöttää tunnukset  
 

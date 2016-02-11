@@ -18,7 +18,6 @@ Käyttäjä hakee tukea aktivoinnin kanssa.
 
 ### Käyttötapauksen kuvaus
 
-![](https://www.lucidchart.com/publicSegments/view/ec888495-2aab-415e-97eb-477073d5331a/image.png)	
 
 1a. Katsoo laatikon kyljestä PetCapsulen tukipalvelunumeron.  
 1b. Hakee PetCapsulen verkkosivulta tukipalvelunumeron.  

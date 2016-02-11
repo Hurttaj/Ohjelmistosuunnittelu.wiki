@@ -243,7 +243,7 @@ Esim. Muutoksia tehdään n.100/päivässä
 ### 1. Miten palveluun kirjaudutaan puhelua varten
 ![](https://www.lucidchart.com/publicSegments/view/757b5a33-306b-4c27-adc4-143b2d1ac68a/image.png)
 
-0. Palvelu on jo otettu käyttöön  
+0.Palvelu on jo otettu käyttöön  
 
 1. Käyttäjä avaa palvelun  
 

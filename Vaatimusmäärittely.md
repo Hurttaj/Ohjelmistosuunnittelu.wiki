@@ -67,7 +67,7 @@ Tämän dokumentin omistaa Oyj PetCapsule AB.
 3. Mitä tehdään jos puhelussa on virhe
 
 #### 1. Miten palveluun kirjaudutaan puhelua varten
-![](https://www.lucidchart.com/publicSegments/view/757b5a33-306b-4c27-adc4-143b2d1ac68a/image.png)
+![](https://www.lucidchart.com/publicSegments/view/d3376a03-3c24-42cf-81e9-9b360eda67bb/image.png)
 
 0.Palvelu on jo otettu käyttöön  
 

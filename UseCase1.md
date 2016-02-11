@@ -1,7 +1,6 @@
 ## PetCapsulen käyttöönotto
 
-Yleiskuvaus	Kuvataan lyhyesti mikä on käyttötapauksen tarkoitus/ tehtävä. 
-Esim. Käyttäjä lisää, muuttaa tai poistaa tietoja
+Käyttäjä aktivoi PetCapsulen ja liittää sen verkkoon.
 
 ## Kuva
 

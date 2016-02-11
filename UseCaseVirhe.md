@@ -4,7 +4,10 @@ Käyttäjä hakee tukea aktivoinnin kanssa.
 
 ## Kuva
 
-![](https://www.lucidchart.com/publicSegments/view/ec888495-2aab-415e-97eb-477073d5331a/image.png)	
+![](https://www.lucidchart.com/publicSegments/view/ec888495-2aab-415e-97eb-477073d5331a/image.png)
+
+##Sekvenssikaavio
+![](https://www.lucidchart.com/publicSegments/view/421b2bd7-9b53-439b-8da4-2ba794cf1d64/image.png)
 
 
 ###Jussi Hurtta

@@ -1,38 +1,38 @@
-## PetCapsulen käyttöönotto
+## PetCapsule palveluun rekisteröityminen
 
-Käyttäjä aktivoi PetCapsulen ja liittää sen verkkoon.
+Käyttäjä rekisteröityy PetCapsule palveluun
 
 ## Kuva
 
-![](https://www.lucidchart.com/publicSegments/view/7c0ead61-b315-4338-91ed-f8d0790b9ad4/image.png)
-
+![](https://www.lucidchart.com/publicSegments/view/341352ca-ae33-4fe4-90c4-689864808583/image.png)
 
 ###Jussi Hurtta
 
   * 11.2.2016 / 1.1
-  * Käyttöönottoprosessi
+  * Rekisteröityminen
 
 ### Esitiedot/ehdot	
 
-  Käyttäjällä on laite jossa on internet-yhteys. Tietokannassa on PetCapsulen sarjanumero, QR-koodi, ja CD-avain.
+Käyttäjällä on laite jossa on internet-yhteys. Käyttäjä on onnistuneesti aktivoinut PetCapsulen ja yhdistänyt sen verkkoon.
 
 ### Käyttötapauksen kuvaus
 
-1. Painaa virtanappia
-2. Valitsee langattoman verkon listasta.  
-3. Syöttää verkon salasanan.  
-4. Käynnistää tietokoneen tai älypuhelimen tai tabletin.  
-5. Käyttäjä ottaa yhteyden verkossa olevaan PetCapsuleen.  
-5.1a Lukee QR koodin älypuhelimella.  
-5.1b Syöttää CD-avaimen koneella ja autentikoi itsensä siten.  
-5.2a Avain oikein, yhteys muodostettu.   
-5.2b Avain väärin. Ruudulle tulee virheilmoitus ja kenttä tyhjenee. (Poikkeus)
-(P1)
+1. Kun käyttäjä on saanut yhteyden PetCapsuleen, järjestelmä uudelleenohjaa hänet kirjautumissivulle.  
+2. Käyttäjä täyttää lomakkeen.  
+2.1. Nimet.  
+2.2. Salasana PetCapsulelle.  
+2.2. Lemmikin nimi ja laji.  
+2.3. Osoite.  
+2.4. Puhelinnumero.  
+2.5. Sähköpostiosoite.  
+2.6. Luottokortin numero.  
+3.a. Palvelin tallentaa täytetyt tiedot.  
+3.b. Pakollinen kenttä puuttuu. Sivu näyttää punaisella puuttuvat kohdat. Palaa kohtaan 2.  
   
 ### Poikkeukset
- 
-P1. Avain on väärin. [Virheen käyttötapaus](https://github.com/Hurttaj/Ohjelmistosuunnittelu/wiki/UseCaseVirhe)
+
+P1. Pakollinen kenttä puuttuu
 	
 ### Lopputulos	
 
-PetCapsule on aktivoitu.
+Käyttäjä on rekisteröitynyt järjestelmään.

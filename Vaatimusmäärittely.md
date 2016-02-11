@@ -61,4 +61,4 @@ Tämän dokumentin omistaa Oyj PetCapsule AB.
 4. Aktivoi laitteen uudella avaimella (UseCase2, kohta 5).  
 
 ###Puhelu
-![](https://www.lucidchart.com/publicSegments/view/d3376a03-3c24-42cf-81e9-9b360eda67bb/image.png)
+![](https://www.lucidchart.com/publicSegments/view/35f461c3-9971-4224-b682-5e4ae6c05914/image.png)

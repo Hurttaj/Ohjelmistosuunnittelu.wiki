@@ -117,8 +117,8 @@ ohjelmiston osa-alueita/lohkoja?
   * Autentikointi ?
   * Laskutus ?
 --->
-## Tärkeimmät asiakaspolut <!--- (Customer Journey Maps) valituiden asiakasprofiilien näkökulmasta
-
+## Tärkeimmät asiakaspolut <!--- (Customer Journey Maps) valituiden asiakasprofiilien näkökulmasta --->
+<!---
   * Tarkennetaan kuvausta tehtävän mukaisesti ?
 --->
 <!--- ### Asiakaspolku käytöönotto [asiakasprofiili_1] näkökulmasta --->

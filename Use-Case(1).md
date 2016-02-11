@@ -21,9 +21,9 @@ Esim. Käyttäjä lisää, muuttaa tai poistaa tietoja
 
 ![](https://www.lucidchart.com/publicSegments/view/f561bc74-3fc8-48f9-aa55-d75e2f9b0c12/image.png)
 
-###Laatija	Kirjataan laatijan nimi.
+###Laatija	Borhan Amini.
 
-  * Päiväys / Versio	Kirjataan laatimispäivä ja versio.
+  * 11.2.2016 / Versio 0.1	Kirjataan laatimispäivä ja versio.
   * Prosessi	Kuvataan mihin prosessiin käyttötapaus kuuluu.
   * Esim. Asiakastietojen käsittelyprosessi.
 	

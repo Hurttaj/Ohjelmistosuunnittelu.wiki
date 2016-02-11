@@ -245,19 +245,19 @@ Esim. Muutoksia tehdään n.100/päivässä
 
 0.Palvelu on jo otettu käyttöön  
 
-1. Käyttäjä avaa palvelun.  
+1.Käyttäjä avaa palvelun 
 
-1a. Palvelu ei ole käytettävissä, näytetään virheilmoitus (poikkeus).    
+1a. Palvelu ei ole käytettävissä, näytetään virheilmoitus (poikkeus)    
 
-2. Käyttäjä syöttää tunnukset.  
+2.Käyttäjä syöttää tunnukset  
 
-2.1. Palvelu tarkistee, ovatko tunnukset oikeat.  
+2.1.Palvelu tarkistee, ovatko tunnukset oikeat  
 
-2.2a. Tunnukset ovat oikeat, ja palveluun kirjaudutaan.  
+2.2a.Tunnukset ovat oikeat, ja palveluun kirjaudutaan  
 
-2.2b. Tunnukset ovat väärät, palveluun ei kirjauduta ja näytetään virheilmoitus (poikkeus).  
+2.2b.Tunnukset ovat väärät, palveluun ei kirjauduta ja näytetään virheilmoitus (poikkeus)  
 
-2.2c. Kirjautuminen ei onnistu, näytetään virheilmoitus.  
+2.2c.Kirjautuminen ei onnistu, näytetään virheilmoitus  
 
 ### 2. Miten puhelu muodostetaan
 ![](https://www.lucidchart.com/publicSegments/view/86647c74-af5d-4422-9aa8-c4833bd662d1/image.png)

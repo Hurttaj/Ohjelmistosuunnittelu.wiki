@@ -1,0 +1,1 @@
+#Puheluyhteyttä ei saada

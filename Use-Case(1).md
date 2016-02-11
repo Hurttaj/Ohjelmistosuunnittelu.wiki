@@ -21,11 +21,10 @@ Esim. Käyttäjä lisää, muuttaa tai poistaa tietoja
 
 ![](https://www.lucidchart.com/publicSegments/view/f561bc74-3fc8-48f9-aa55-d75e2f9b0c12/image.png)
 
-###Laatija	Borhan Amini.
+###Borhan Amini.
 
-  * 11.2.2016 / Versio 0.1	Kirjataan laatimispäivä ja versio.
-  * Prosessi	Kuvataan mihin prosessiin käyttötapaus kuuluu.
-  * Esim. Asiakastietojen käsittelyprosessi.
+  * 11.2.2016 / Versio 0.1
+  * Login
 	
 ### Käyttäjäroolit	Kuvataan käyttötapauksen käyttäjäroolit	Roolin oikeudet
 

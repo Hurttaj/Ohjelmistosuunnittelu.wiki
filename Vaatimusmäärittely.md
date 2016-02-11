@@ -1,4 +1,4 @@
-## XXXXXX-palvelun/ohjelmiston vaatimusmäärittely
+## Pet Capsulen vaatimusmäärittely
 
 Dokumentin versionumero X.Y
 

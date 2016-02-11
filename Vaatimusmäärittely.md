@@ -117,15 +117,15 @@ ohjelmiston osa-alueita/lohkoja?
   * Autentikointi ?
   * Laskutus ?
 --->
-## Tärkeimmät asiakaspolut <!---(Customer Journey Maps) valituiden asiakasprofiilien näkökulmasta
+## Tärkeimmät asiakaspolut <!--- (Customer Journey Maps) valituiden asiakasprofiilien näkökulmasta
 
   * Tarkennetaan kuvausta tehtävän mukaisesti ?
 --->
-<!---### Asiakaspolku käytöönotto [asiakasprofiili_1] näkökulmasta--->
+<!--- ### Asiakaspolku käytöönotto [asiakasprofiili_1] näkökulmasta --->
 ###Käyttöönotto
 ![](https://www.lucidchart.com/publicSegments/view/c1f5bc22-4b61-42fc-ab1a-d69da7d1d437/image.png)
-<!---* lorem ipsum
-* Blue Print-kuva ?--->
+<!--- * lorem ipsum
+* Blue Print-kuva ? --->
 
 
 <!---### Asiakaspolku tuotteen takuukorjaus [asiakasprofiili_2] näkökulmasta--->

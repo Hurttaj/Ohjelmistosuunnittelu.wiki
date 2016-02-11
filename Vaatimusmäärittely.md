@@ -178,7 +178,7 @@ ohjelmiston osa-alueita/lohkoja?
   * Ominaisuuteen liittyvät vaatimukset ?
   * UI-Näkymä ?
   * Prototyyppi näkymä?
-  * Testauksessa huomioitavaa
+  * Testauksessa huomioitavaa--->
 
 ## Käyttötapaukset
 
@@ -296,7 +296,7 @@ Esim. Muutoksia tehdään n.100/päivässä
 
 3c.Tuki lähettää huoltomiehen korjaamaan ongelman
 
-## Riskit  (Risks)
+<!--- ## Riskit  (Risks)
 
    * Tunnistetaan ohjelmistoon/palveluun liittyviä riskejä..
    * [Riskienhallinta](https://fi.wikipedia.org/wiki/Riskienhallinta)

@@ -21,6 +21,43 @@ Tämän dokumentin omistaa Oyj PetCapsule AB.
 ###Pet Capsulen kontrollointi
 ![](https://www.lucidchart.com/publicSegments/view/39a532f0-f873-4ecf-9139-95e055932390/image.png)
 
+## Tärkeimmät piirteet/ominaisuudet (Features)
+
+  * Kirjataan tärkeimmät ominaisuudet
+  * Mitä ovat oleelliset ominaiduudet ?
+  * [Tsekkaa MVP - Minimum Viable Product Features](https://en.wikipedia.org/wiki/Minimum_viable_product)
+
+### Ominaisuus 1
+
+  * Kuvaus
+  * Ominaisuuteen liittyvät vaatimukset ?
+  * UI-Näkymä ?
+  * Testauksessa huomioitavaa
+
+### Ominaisuus 2
+
+  * Kuvaus
+  * Ominaisuuteen liittyvät vaatimukset ?
+  * UI-Näkymä ?
+  * Testauksessa huomioitavaa
+
+### Ominaisuus 3
+
+  * Kuvaus
+  * Ominaisuuteen liittyvät vaatimukset ?
+  * UI-Näkymä ?
+  * Prototyyppi näkymä?
+  * Testauksessa huomioitavaa
+
+### Ominaisuus 4
+
+  * Kuvaus
+  * Ominaisuuteen liittyvät vaatimukset ?
+  * UI-Näkymä ?
+  * Prototyyppi näkymä?
+  * Testauksessa huomioitavaa
+
+
 ## Käyttötapaukset
 
 ### Pet Capsulen käyttöönotto

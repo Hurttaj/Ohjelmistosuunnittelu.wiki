@@ -26,15 +26,13 @@ Tämän dokumentin omistaa Oyj PetCapsule AB.
 ### Verkkosivut
 
   * Palvelulla on oltava verkkosivut avoimessa verkossa.
-  * 
+  * Verkkosivujen pitää olla luettavia, markkinoida tuotetta tehokkaasti, ja ohjata käyttäjä jonnekin mistä sen voi ostaa.
+  * Verkkosivuilla pitää pystyä myös rekisteröidä tuote.
 
-### Ominaisuus 2
+### Näyttöpääte
 
-  * Kuvaus
-  * Ominaisuuteen liittyvät vaatimukset ?
-  * UI-Näkymä ?
-  * Testauksessa huomioitavaa
-
+  * PetCapsulella on näyttöpääte ja näppäimistö jolla sen voi yhdistää verkkoon
+  * Näyttö voi olla täysin tekstipohjainen
 ### Ominaisuus 3
 
   * Kuvaus

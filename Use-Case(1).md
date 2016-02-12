@@ -19,7 +19,7 @@ Esim. Käyttäjä lisää, muuttaa tai poistaa tietoja
 
 ## Kuva
 
-![](https://www.lucidchart.com/publicSegments/view/f561bc74-3fc8-48f9-aa55-d75e2f9b0c12/image.png)
+![](https://www.lucidchart.com/publicSegments/view/6d2ec11b-7028-4542-b00c-e663f5fb2ccc/image.png)
 
 ###Borhan Amini.
 

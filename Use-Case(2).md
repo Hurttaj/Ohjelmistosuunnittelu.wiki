@@ -20,7 +20,6 @@ The user is able to make change in the condition of the capsule at the moment an
 ###Borhan Amini.
 
   * 12.2.2016 / Versio 1.1
-  * Login
 	
 ### User's roles
   * Role 1 ---> Admin ------> Login, Status change, Privacy control, Account control

@@ -19,8 +19,7 @@ The user see how is the condition of the capsule at the moment and some status d
 
 ###Borhan Amini.
 
-  * 11.2.2016 / Versio 0.1
-  * Login
+  * 12.2.2016 / Versio 1.1
 	
 ### User's roles
   * Role 1 ---> Admin ------> Login, Status change, Privacy control, Account control

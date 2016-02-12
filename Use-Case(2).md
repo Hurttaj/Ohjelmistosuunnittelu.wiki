@@ -47,7 +47,7 @@ note 3: It is possible for the one Admin user to own more than one capsule.
 5.1.1 Confirmation applied message appears
 5.2. Back to the previous
 6. Back to the Capsule settings page
-6.1. Do the 3. 4. 5. 5.1/5.2
+6.1. Do the steps 3.  4.  5.  5.1/5.2
 6.2. Back to the main page
 7. IF now error 
 

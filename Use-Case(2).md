@@ -39,15 +39,25 @@ note 3: It is possible for the one Admin user to own more than one capsule.
 
 ### Use case description
 Step1.  Press the button of change status from the main page of the app.
+
 Step2.  New page(Capsule settings) opens
+
 Step3.  Select one of the available options to make changes
+
 Step4.  Set the parameters and values to the desired
+
 Step5.  Confirm the changes in order to execute them on the capsule
+
 Step5.1 Confirm (Confirmation applied message appears)
+
 Step5.2 Do not confirm and Back to the previous(capsule settings page)
+
 Step6. Back to the Capsule settings page
+
 Step7. Do the steps 3., 4., 5. and 5.1/5.2
+
 Step8. Back to the main page
+
 Step9. IF no error occurred the dynamic diagrams show the condition changing
 
 Note 1: The parameters and values are limited to the certain max and min value.

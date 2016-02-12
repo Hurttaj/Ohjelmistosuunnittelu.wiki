@@ -59,7 +59,7 @@ Step7. Do the steps 3., 4., 5. and 5.1/5.2
 Step8. Back to the main page
 
 Step9. IF no error occurred the dynamic diagrams show the condition changing
-
+***
 Note 1: The parameters and values are limited to the certain max and min value.
 
 Note 2: By reaching the max value of a parameter a warning appears

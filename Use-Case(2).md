@@ -42,13 +42,13 @@ note 3: It is possible for the one Admin user to own more than one capsule.
 2. New page(Capsule settings) opens
 3. Select one of the available options to make changes
 4. Set the parameters and values to the desired(Excep 1)
-5. Confirm the changes made in order to execution
-5.1. Confirm
-5.1.1 Confirmation applied message appears
-5.2. Back to the previous
-6. Back to the Capsule settings page
-6.1. Do the steps 3.  4.  5.  5.1/5.2
-6.2. Back to the main page
+5. Confirm the changes made in order to execution 
+5.1. Confirm 
+5.1.1 Confirmation applied message appears 
+5.2. Back to the previous 
+6. Back to the Capsule settings page 
+6.1. Do the steps 3.  4.  5.  5.1/5.2 
+6.2. Back to the main page 
 7. IF now error 
 
 note 1: By reaching the max value of a parameter a warning appears

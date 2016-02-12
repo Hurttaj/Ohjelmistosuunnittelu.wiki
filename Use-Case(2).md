@@ -30,10 +30,9 @@ note 1: Assistant granted the all rights of the account after the identification
 
 note 2: The number of normal user is limited, one admin, one assistant
 
-### Esitiedot/ehdot	
+### Pre- requisites and conditions
 
-  * Kuvataan käyttötapauksen esiehdot, kuten esim. mitä järjestelmä tietää, mitä tietoja järjestelmä tarvitsee, mitä pitää olla tehtynä, mitä käyttötapaus olettaa, missä tilassa järjestelmä on, jotta käyttötapaus voidaan suorittaa. 	
-  * Esim. Käsittelijä on kirjautunut järjestelmään omilla tunnuksillaan. Käsittelijä on syöttänyt asiakasnumeron järjestelmään. Järjestelmä on hakenut asiakkaan tiedot asiakastietokannasta ja avannut ne käsittelijälle.
+  The user is logged into the application with their own passwords. The user has entered a serial number of a pet capsule in the system. The system is requested the customer data from the customer database and opened them to the user's application.
 
 ### Käyttötapauksen kuvaus
 

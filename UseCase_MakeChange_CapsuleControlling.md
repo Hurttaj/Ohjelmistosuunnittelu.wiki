@@ -1,6 +1,6 @@
-##Controlling the condirion of the capsule
+##Controlling the condition of the capsule
 ###Changing the condition
-The user is able to make change in the condition of the capsule at the moment and set it for a desired time or period
+The user is able to make change in the current condition of the capsule and set it for a desired time or period
 ![](https://www.lucidchart.com/publicSegments/view/4b75838a-b84b-482f-99d7-73333ce38dae/image.png)
 
 ###Borhan Amini.

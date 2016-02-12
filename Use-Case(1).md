@@ -12,10 +12,9 @@ http://www.jhs-suositukset.fi/web/guest/jhs/recommendations/173
 Kiitokset alkuperäisen tekijöille!
 
 
-###Controlling the condition of the PetCapule(Temprature, Humidity and ...)
-##Login
-Yleiskuvaus	Kuvataan lyhyesti mikä on käyttötapauksen tarkoitus/ tehtävä. 
-Esim. Käyttäjä lisää, muuttaa tai poistaa tietoja
+###Controlling the condirion of the capsule
+##Displaying the condition
+The user see how is the condition of the capsule at the moment and some status diagram for example in past one hour or one day
 
 ## Kuva
 

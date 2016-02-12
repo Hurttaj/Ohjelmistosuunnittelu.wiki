@@ -1,17 +1,3 @@
-
-
-
-Käyttötapauskuvaus-pohja
-
-# Lähde
-
-Tämä wiki-dokumentin runko pohjautuu seuraavaan lähteeseen. 
-
-http://www.jhs-suositukset.fi/web/guest/jhs/recommendations/173
-
-Kiitokset alkuperäisen tekijöille!
-
-
 ##Controlling the condirion of the capsule
 ###Changing the condition
 The user is able to make change in the condition of the capsule at the moment and set it for a desired time or period

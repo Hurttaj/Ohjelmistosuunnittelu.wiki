@@ -12,12 +12,9 @@ http://www.jhs-suositukset.fi/web/guest/jhs/recommendations/173
 Kiitokset alkuperäisen tekijöille!
 
 
-###Controlling the condirion of the capsule
-##Displaying the condition
+##Controlling the condirion of the capsule
+###Displaying the condition
 The user see how is the condition of the capsule at the moment and some status diagram for example in past one hour or one day
-
-## Kuva
-
 ![](https://www.lucidchart.com/publicSegments/view/57beea1e-107b-4666-bfba-c1856f3bb223/image.png)
 
 ###Borhan Amini.
@@ -25,11 +22,12 @@ The user see how is the condition of the capsule at the moment and some status d
   * 11.2.2016 / Versio 0.1
   * Login
 	
-### Käyttäjäroolit	Kuvataan käyttötapauksen käyttäjäroolit	Roolin oikeudet
-
-  * rooli 1	esim. käsittelijä	Luku- ja kirjoitusoikeudet
-  * rooli 2	esim. toinen järjestelmä	Luku- ja kirjoitusoikeudet
-  * rooli 3	esim. pääkäyttäjä	Kaikki oikeudet
+### User's roles
+  * Role 1	Main, Admin     Login, Status change, Privacy control, Account control
+  * Role 2	Assistant       Login, Status change, Privacy control, Account control in case of emergency
+  * Role 3	Normal          Login
+note 1: Assistant granted the all rights of the account after the authorization in case of emergency
+note 2: The number of normal user is limited, one admin, one assistant
 
 ### Esitiedot/ehdot	
 

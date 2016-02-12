@@ -13,13 +13,13 @@ Kiitokset alkuperäisen tekijöille!
 
 
 ##Controlling the condirion of the capsule
-###Displaying the condition
-The user see how is the condition of the capsule at the moment and some status diagram for example in past one hour or one day
+###Changing the condition
+The user is able to make change in the condition of the capsule at the moment and set it for a desired time or period
 ![](https://www.lucidchart.com/publicSegments/view/4b75838a-b84b-482f-99d7-73333ce38dae/image.png)
 
 ###Borhan Amini.
 
-  * 11.2.2016 / Versio 0.1
+  * 12.2.2016 / Versio 1.1
   * Login
 	
 ### User's roles

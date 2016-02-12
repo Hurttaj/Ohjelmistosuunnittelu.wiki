@@ -23,9 +23,9 @@ The user see how is the condition of the capsule at the moment and some status d
   * Login
 	
 ### User's roles
-  * Role 1	Main, Admin     Login, Status change, Privacy control, Account control
-  * Role 2	Assistant       Login, Status change, Privacy control, Account control in case of emergency
-  * Role 3	Normal          Login
+  * Role 1 -----> Main, Admin -----> Login, Status change, Privacy control, Account control
+  * Role 2 -----> Assistant -------> Login, Status change, Privacy control, Account control in case of emergency
+  * Role 3 -----> Normal ----------> Login
 note 1: Assistant granted the all rights of the account after the authorization in case of emergency
 note 2: The number of normal user is limited, one admin, one assistant
 

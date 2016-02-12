@@ -43,9 +43,13 @@ note 3: It is possible for the one Admin user to own more than one capsule.
 3. Select one of the available options to make changes
 4. Set the parameters and values to the desired
 5. Confirm the changes in order to execute them on the capsule
+
 5.1. Confirm
+
 5.1.1 Confirmation applied message appears
+
 5.2 Back to the previous
+
 6. Back to the Capsule settings page
 7. Do the steps 3 .  4.  5.  5.1/5.2
 8. Back to the main page

@@ -12,7 +12,7 @@ http://www.jhs-suositukset.fi/web/guest/jhs/recommendations/173
 Kiitokset alkuperäisen tekijöille!
 
 
-##Controlling the condirion of the capsule
+##Controlling the condition of the capsule
 ###Displaying the condition
 The user see how is the condition of the capsule at the moment and some status diagram for example in past one hour or one day
 ![](https://www.lucidchart.com/publicSegments/view/57beea1e-107b-4666-bfba-c1856f3bb223/image.png)

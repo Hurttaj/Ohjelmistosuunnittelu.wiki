@@ -74,4 +74,4 @@ Excep 3. The application fail due to the capsule's hardware or software damage
 * In case of the Excep 2. the related alarm message will appear and system recommend the predefined options to the Admin user to fix the problem
 
 ### End result
-Every thing is went well, changes are made and user could see the condition changing through the dynamic diagrams on the main page of the application
+Everything went well, changes are made and user could see the condition changing through the dynamic diagrams on the main page of the application

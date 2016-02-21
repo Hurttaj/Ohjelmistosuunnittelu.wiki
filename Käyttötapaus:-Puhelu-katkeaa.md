@@ -19,3 +19,8 @@ Asiakkaalle näytetään virheilmoitus, jossa on yleiset neuvot virheen mahdolli
 
 ###Käyttötiheys
 Käyttötiheys vaihtelee riippuen esimerkiksi käyttäjän verkkoyhteydestä. Optimaalitlianteessa käyttötiheys alle viisi per  vuosi.
+
+####Lähde
+Tämä wiki-dokumentti pohjautuu seuraavaan runkoon.
+https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/kayttotapauskuvauksen-pohja.md
+Kiitos alkuperäisille tekijöille!

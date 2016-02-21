@@ -22,5 +22,7 @@ Käyttötiheys vaihtelee riippuen esimerkiksi käyttäjän verkkoyhteydestä. Op
 
 ####Lähde
 Tämä wiki-dokumentti pohjautuu seuraavaan runkoon.
+
 https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/kayttotapauskuvauksen-pohja.md
+
 Kiitos alkuperäisille tekijöille!

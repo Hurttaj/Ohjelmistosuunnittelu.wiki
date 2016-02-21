@@ -20,7 +20,7 @@
 4. Käyttäjä sulkee yhteyden
 
 ###Poikkeukset
- * P1: Yhteys katkeaa. Jos yhteys katkeaa, siirrytään käyttöapaukseen [Puhelu katkeaa](https://github.com/Hurttaj/Ohjelmistosuunnittelu/wiki/Käyttötapaus%3A-Puhelu-katkeaa).
+ * P1: Yhteys katkeaa. Jos yhteys katkeaa, siirrytään käyttötapaukseen ["Puhelu katkeaa"](https://github.com/Hurttaj/Ohjelmistosuunnittelu/wiki/Käyttötapaus%3A-Puhelu-katkeaa).
 
 ###Lopputulos
 Käyttäjälle näytetään puhelun sulkeutuneen.

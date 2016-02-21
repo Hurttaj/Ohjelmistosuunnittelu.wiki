@@ -1,5 +1,21 @@
+##Puhelu katkeaa
+
+###Kuva
+
 ![](https://www.lucidchart.com/publicSegments/view/6a7ffe57-3597-4bc7-9800-ce530b477b03/image.png)  
+
+###Juuso Minkkilä
+ * 2016-02-21 / v2.0
+ * Prosessi joka suoritetaan, kun puhelu katkeaa
+
+###Käyttötapauken kuvaus
 1. Puhelu katkeaa  
 2. Käyttäjälle näytetään virheilmoitus yhteyden katkeamisesta  
 2.1. Käyttäjää ehdotetaan koettamaan soittoa uudestaan  
 2.2. Käyttäjää kehotetaan konsultoimaan virheenkorjausohjeita tai ottamaan yhteyttä tukeen  
+
+###Lopputulos
+Asiakkaalle näytetään virheilmoitus, jossa on yleiset neuvot virheen mahdolliseen korjaamiseen.
+
+###Käyttötiheys
+Käyttötiheys vaihtelee riippuen esimerkiksi käyttäjän verkkoyhteydestä. Optimaalitlianteessa käyttötiheys alle viisi per  vuosi.

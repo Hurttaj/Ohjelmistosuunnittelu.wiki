@@ -13,7 +13,7 @@
  * Puhelu on aloitettu
  * Puheluyhteys katkeaa
 
-###Käyttötapauken kuvaus
+###Käyttötapauksen kuvaus
 1. Puhelu katkeaa  
 2. Käyttäjälle näytetään virheilmoitus yhteyden katkeamisesta  
 2.1. Käyttäjää ehdotetaan koettamaan soittoa uudestaan  

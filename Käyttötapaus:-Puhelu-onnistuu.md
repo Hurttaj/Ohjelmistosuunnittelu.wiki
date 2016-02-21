@@ -7,6 +7,10 @@
  * 2016-02-21 / v2.0
  * Prosessi joka suoritetaan, kun puhelu katkeaa
 
+###Esitiedot ja ehdot
+ * Laite sekä sen vaatima palvelu ovat asetettu käyttökuntoon
+ * Palveluun on kirjauduttu
+
 ###Käyttötapauksen kuvaus
 1. Puheluyhteyttä yritetään muodostaa  
 2. Yhteyden muodostus onnistuu  
@@ -17,3 +21,16 @@
 
 ###Poikkeukset
  * P1: Yhteys katkeaa. Jos yhteys katkeaa, siirrytään käyttöapaukseen [Puhelu katkeaa](https://github.com/Hurttaj/Ohjelmistosuunnittelu/wiki/Käyttötapaus%3A-Puhelu-katkeaa).
+
+###Lopputulos
+Käyttäjälle näytetään puhelun sulkeutuneen.
+
+###Käyttötiheys
+Käyttötiheys on noin kerran päivässä.
+
+####Lähde
+Tämä wiki-dokumentti pohjautuu seuraavaan runkoon.
+
+https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/kayttotapauskuvauksen-pohja.md
+
+Kiitos alkuperäisille tekijöille!

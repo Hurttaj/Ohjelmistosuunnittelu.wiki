@@ -5,7 +5,7 @@
 
 ###Juuso Minkkilä
  * 2016-02-21 / v2.0
- * Prosessi joka suoritetaan, kun puhelu katkeaa
+ * Prosessi joka suoritetaan, kun puhelua yritetään muodostaa
 
 ###Esitiedot ja ehdot
  * Laite sekä sen vaatima palvelu ovat asetettu käyttökuntoon
@@ -20,7 +20,8 @@
 4. Käyttäjä sulkee yhteyden
 
 ###Poikkeukset
- * P1: Yhteys katkeaa. Jos yhteys katkeaa, siirrytään käyttötapaukseen ["Puhelu katkeaa"](https://github.com/Hurttaj/Ohjelmistosuunnittelu/wiki/Käyttötapaus%3A-Puhelu-katkeaa).
+ * P1: Puheluyhteyttä ei voida muodostaa. Jos näin käy, siirrytään käyttötapaukseen ["Puheluyhteyttä ei saada"](https://github.com/Hurttaj/Ohjelmistosuunnittelu/wiki/Käyttötapaus%3A-Puheluyhteyttä-ei-saada).
+ * P2: Yhteys katkeaa. Jos yhteys katkeaa, siirrytään käyttötapaukseen ["Puhelu katkeaa"](https://github.com/Hurttaj/Ohjelmistosuunnittelu/wiki/Käyttötapaus%3A-Puhelu-katkeaa).
 
 ###Lopputulos
 Käyttäjälle näytetään puhelun sulkeutuneen.

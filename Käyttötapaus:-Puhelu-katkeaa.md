@@ -8,6 +8,11 @@
  * 2016-02-21 / v2.0
  * Prosessi joka suoritetaan, kun puhelu katkeaa
 
+###Esitiedot ja ehdot
+ * Laite sekä sen vaatima palvelu ovat asetettu käyttökuntoon
+ * Puhelu on aloitettu
+ * Puheluyhteys katkeaa
+
 ###Käyttötapauken kuvaus
 1. Puhelu katkeaa  
 2. Käyttäjälle näytetään virheilmoitus yhteyden katkeamisesta  

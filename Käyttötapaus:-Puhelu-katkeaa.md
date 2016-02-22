@@ -4,6 +4,10 @@
 
 ![](https://www.lucidchart.com/publicSegments/view/6a7ffe57-3597-4bc7-9800-ce530b477b03/image.png)  
 
+###Sekvenssikaavio
+
+<iframe frameborder="0" style="width:100%;height:518px" src="https://www.draw.io/?chrome=0&db=0&od=0#G0B4ri_pVH1er2YXVyandQZkVib0k"></iframe>
+
 ###Juuso Minkkilä
  * 2016-02-21 / v2.0
  * Prosessi joka suoritetaan, kun puhelu katkeaa

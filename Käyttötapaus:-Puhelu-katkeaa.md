@@ -6,7 +6,7 @@
 
 ###Sekvenssikaavio
 
-![](blob:https%3A//drive.google.com/94cc1678-1557-42ce-8300-6439cb958912)
+![](http://i.imgur.com/qQ6BzLW.png?1)
 
 ###Juuso Minkkilä
  * 2016-02-21 / v2.0

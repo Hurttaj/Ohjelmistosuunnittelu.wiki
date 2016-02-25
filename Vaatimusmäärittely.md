@@ -70,6 +70,6 @@ Tämän dokumentin omistaa Oyj PetCapsule AB.
 
 ###Puhelu
 ![](https://www.lucidchart.com/publicSegments/view/35f461c3-9971-4224-b682-5e4ae6c05914/image.png)  
-[1. Tapaus: Puhelu onnistuu](https://github.com/Hurttaj/Ohjelmistosuunnittelu/wiki/UC-05)   
-[2. Tapaus: Puhelu katkeaa](https://github.com/Hurttaj/Ohjelmistosuunnittelu/wiki/UC-06)    
-[3. Tapaus: Puheluyhteyttä ei saada](https://github.com/Hurttaj/Ohjelmistosuunnittelu/wiki/UC-04)  
+[1. tapaus: Puhelu onnistuu](https://github.com/Hurttaj/Ohjelmistosuunnittelu/wiki/UC-05)   
+[2. tapaus: Puhelu katkeaa](https://github.com/Hurttaj/Ohjelmistosuunnittelu/wiki/UC-06)    
+[3. tapaus: Puheluyhteyttä ei saada](https://github.com/Hurttaj/Ohjelmistosuunnittelu/wiki/UC-04)  

@@ -42,7 +42,7 @@ Tämän dokumentin omistaa Oyj PetCapsule AB.
   * Prototyyppi näkymä?
   * Testauksessa huomioitavaa
 
-### 
+### Ominaisuus 4
 
   * Kuvaus
   * Ominaisuuteen liittyvät vaatimukset ?

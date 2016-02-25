@@ -33,7 +33,8 @@ Tämän dokumentin omistaa Oyj PetCapsule AB.
 
   * PetCapsulella on näyttöpääte ja näppäimistö jolla sen voi yhdistää verkkoon
   * Näyttö voi olla täysin tekstipohjainen
-### Ominaisuus 3
+
+### Verkkoyhteys
 
   * Kuvaus
   * Ominaisuuteen liittyvät vaatimukset ?
@@ -41,7 +42,7 @@ Tämän dokumentin omistaa Oyj PetCapsule AB.
   * Prototyyppi näkymä?
   * Testauksessa huomioitavaa
 
-### Ominaisuus 4
+### 
 
   * Kuvaus
   * Ominaisuuteen liittyvät vaatimukset ?

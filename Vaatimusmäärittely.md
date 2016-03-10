@@ -45,7 +45,9 @@ Tämän dokumentin omistaa Oyj PetCapsule AB.
 ### Videopuheluyhteys
 
   * PetCapsuleen on saatava videopuheluyhteys
-  * Puhelu on voitava katkaista milloin tahansa; Sovelluksen käyttämä mikrofoni on oltava valittavissa; UI:n elementtien koko on muokattavissa
+  * Puhelu on voitava katkaista milloin tahansa; 
+Sovelluksen käyttämä mikrofoni on oltava valittavissa; 
+UI:n elementtien koko on muokattavissa
   * Käyttäjäpalaute on otettava huomioon mahdollisimman aikaisessa vaiheessa; Puheluun liittyvät mahdollistet rajoitteet ja riskit on pyrittävä huomaamaan mahdollisimman aikaisin
 
 

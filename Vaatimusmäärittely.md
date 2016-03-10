@@ -25,17 +25,20 @@ Tämän dokumentin omistaa Oyj PetCapsule AB.
 
 ### Verkkosivut
 
+[Linkki ominaisuuskuvaukseen](https://github.com/Hurttaj/Ohjelmistosuunnittelu/wiki/FT-01)
   * Palvelulla on oltava verkkosivut avoimessa verkossa.
   * Verkkosivujen pitää olla luettavia, markkinoida tuotetta tehokkaasti, ja ohjata käyttäjä jonnekin mistä sen voi ostaa.
   * Verkkosivuilla pitää pystyä myös rekisteröidä tuote.
 
 ### Näyttöpääte
 
+[Linkki ominaisuuskuvaukseen](https://github.com/Hurttaj/Ohjelmistosuunnittelu/wiki/FT-02)
   * PetCapsulella on näyttöpääte ja näppäimistö jolla sen voi yhdistää verkkoon
   * Näyttö voi olla täysin tekstipohjainen
 
 ### Verkkoyhteys
 
+[Linkki ominaisuuskuvaukseen](https://github.com/Hurttaj/Ohjelmistosuunnittelu/wiki/FT-03)
   * Kuvaus
   * Ominaisuuteen liittyvät vaatimukset ?
   * UI-Näkymä ?

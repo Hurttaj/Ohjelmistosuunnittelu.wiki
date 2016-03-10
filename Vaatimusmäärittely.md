@@ -44,6 +44,7 @@ Tämän dokumentin omistaa Oyj PetCapsule AB.
 
 ### Videopuheluyhteys
 
+  * [Linkki ominaisuuskuvaukseen](https://github.com/Hurttaj/Ohjelmistosuunnittelu/wiki/FT-04)
   * PetCapsuleen on saatava videopuheluyhteys
   * Puhelu on voitava katkaista milloin tahansa 
   * Sovelluksen käyttämä mikrofoni on oltava valittavissa; 
@@ -52,10 +53,23 @@ Tämän dokumentin omistaa Oyj PetCapsule AB.
   * Testattaessa puheluun liittyvät mahdollistet rajoitteet ja riskit on pyrittävä huomaamaan mahdollisimman aikaisin
 
 ### PetCapsulen asukin etäkutsuminen
+
+  * [Linkki ominaisuuskuvaukseen](https://github.com/Hurttaj/Ohjelmistosuunnittelu/wiki/FT-05)
   * PetCapsulen asukkia voidaan kutsua Capsuleen
   * Käyttäjä näkee ruudulla jatkuvasti "Kutsu asukkia"-painikkeen
   * Kutsumiseen myös käytettävissä oleva näppäinyhdistelmä ei saa olla ristiriidassa käyttöjärjestelmän näppäinyhdistelmien kanssa
   * Testattaessa käyttäjäpalaute on huomioitava mahdollisimman aikaisessa vaiheessa, varsinkin käyttöliittymän suhteen
+
+### Etäruokinta
+
+  * [Linkki ominaisuuskuvaukseen](https://github.com/Hurttaj/Ohjelmistosuunnittelu/wiki/FT-06)
+  * PetCapsulen asukkia voidaan etäruokkia
+  * Ruokintalaitetta on voitava käyttää PetCapsule-sovelluksesta
+  * Annetun ruoan määrä on oltava säädeltävissä
+  * Annetun ruoan määrä on voitava tallentaa
+  * Etäruokinta-ominaisuuden on oltava helposti loydettävissä
+  * Etäruokinta-ominaisuuden on oltava helppokäyttöinen
+  * Testattaessa käyttäjäpalaute on otettava huomioon mahdollisimman aikaisessa vaiheessa, varsinkin käyttöliittymän osalta
 
 ## Käyttötapaukset
 

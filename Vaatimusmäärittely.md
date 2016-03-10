@@ -51,6 +51,8 @@ Tämän dokumentin omistaa Oyj PetCapsule AB.
   * Testattaessa käyttäjäpalaute on otettava huomioon mahdollisimman aikaisessa vaiheessa
   * Testattaessa puheluun liittyvät mahdollistet rajoitteet ja riskit on pyrittävä huomaamaan mahdollisimman aikaisin
 
+### PetCapsulen asukin etäkutsuminen
+  * PetCapsulen asukkia voidaan kutsua Capsuleen
 
 ## Käyttötapaukset
 

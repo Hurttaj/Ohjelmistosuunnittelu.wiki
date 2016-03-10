@@ -53,6 +53,9 @@ Tämän dokumentin omistaa Oyj PetCapsule AB.
 
 ### PetCapsulen asukin etäkutsuminen
   * PetCapsulen asukkia voidaan kutsua Capsuleen
+  * Käyttäjä näkee ruudulla jatkuvasti "Kutsu asukkia"-painikkeen
+  * Kutsumiseen myös käytettävissä oleva näppäinyhdistelmä ei saa olla ristiriidassa käyttöjärjestelmän näppäinyhdistelmien kanssa
+  * Testattaessa käyttäjäpalaute on huomioitava mahdollisimman aikaisessa vaiheessa, varsinkin käyttöliittymän suhteen
 
 ## Käyttötapaukset
 

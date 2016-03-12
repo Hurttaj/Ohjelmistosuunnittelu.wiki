@@ -34,35 +34,25 @@ note 3: It is possible for the one Admin user to own more than one capsule.
 
 ### Pre- requisites and conditions
 
-  The user is logged into the application with their own passwords. The user has entered a serial number of a pet capsule in the system or used QR code. The system is requested the customer data from the customer database and opened them to the user's application.
+  The user is logged into the application with their own passwords. The user has entered a serial number of a pet capsule in the system or used QR code. The system is requested the customer data from the customer database and opened them to the user's application. The current status automatically display in the home page and for more status diagrams the user select the <status diagram> button.
 
 
 ### Use case description
-Step1.  Press the button of change status from the main page of the app.
+Step1.  Press the <status diagram> button from the home page of the app.
 
-Step2.  New page(Capsule settings) opens
+Step2.  New page (period options) opens
 
-Step3.  Select one of the available options to make changes
+Step3.  Select one of the available options to make diagram (last one hour,last 24 hours, last week or etc.)
 
-Step4.  Set the parameters and values to the desired
+Step4.  The application analyzes the data and make diagrams
 
-Step5.  Confirm the changes in order to execute them on the capsule
+Step5.  The application display the diagrams
 
-Step5.1 Confirm (Confirmation applied message appears)
+Step6. Back to the previous page
 
-Step5.2 Do not confirm and Back to the previous(capsule settings page)
+Step7. Back to the home page
 
-Step6. Back to the Capsule settings page
-
-Step7. Do the steps 3., 4., 5. and 5.1/5.2
-
-Step8. Back to the main page
-
-Step9. IF no error occurred the dynamic diagrams show the condition changing
 ***
-Note 1: The parameters and values are limited to the certain max and min value.
-
-Note 2: By reaching the max value of a parameter a warning appears
 
 ### Exceptions
 Excep 2. The application fail due to connection failure
@@ -74,4 +64,4 @@ Excep 3. The application fail due to the capsule's hardware or software damage
 * In case of the Excep 2. the related alarm message will appear and system recommend the predefined options to the Admin user to fix the problem
 
 ### End result
-Everything went well, changes are made and user could see the condition changing through the dynamic diagrams on the main page of the application
+Everything went well, status diagrams are made and user could see them and the dynamic diagrams on the main page of the application displays on home page

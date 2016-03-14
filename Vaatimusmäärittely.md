@@ -19,7 +19,7 @@ Tämän dokumentin omistaa Oyj PetCapsule AB.
 ![](http://i.imgur.com/BKbIlbc.png)
 
 ###Pet Capsulen kontrollointi
-![](https://www.lucidchart.com/publicSegments/view/d36038ee-32a3-4e4d-9909-db9b9021f2ea/image.png)
+![](https://www.lucidchart.com/publicSegments/view/21b967ba-96d4-44d0-87ee-d3a5629067e5/image.png)
 
 ## Tärkeimmät piirteet/ominaisuudet (Features)
 

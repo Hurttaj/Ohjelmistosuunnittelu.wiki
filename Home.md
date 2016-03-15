@@ -7,4 +7,4 @@ Tässä blueprint videopuhelusta.
 <!--- ![](https://www.lucidchart.com/publicSegments/view/05b0dae7-3950-446c-a563-5413220e48e3/image.png) --->
 ![](http://i.imgur.com/BKbIlbc.png)
 
-![](https://www.lucidchart.com/publicSegments/view/d36038ee-32a3-4e4d-9909-db9b9021f2ea/image.png)
+![](https://www.lucidchart.com/publicSegments/view/b537ef2a-6c28-44dd-9c74-73a0c6b6ee6a/image.png)

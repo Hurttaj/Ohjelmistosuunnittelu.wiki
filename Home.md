@@ -35,12 +35,12 @@ Tämä dokumentti on PetCapsulen vaatimusmäärittely. PetCapsule on lemmikinomi
 
 ### Asiakasprofiilit
 <!-- linkit -->
-* Jarno Purnu (Profiili1)  
-* Sad Frog (linkki)  
-* Simo Selin (Profiili3)
-* Eliisa Avanto (linkki)
-* Jamppa K. Ukka (linkki)
-* Maija Laatikka (linkki)
+* Jarno Purnu [linkki](Profiili1)  
+* Sad Frog [linkki]  
+* Simo Selin [linkki](Profiili3)
+* Eliisa Avanto [linkki]
+* Jamppa K. Ukka [linkki]
+* Maija Laatikka [linkki]
 
 ## Tärkeimmät asiakaspolut 
 

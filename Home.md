@@ -24,6 +24,27 @@ Tämän dokumentin omistaa Oyj PetCapsule AB.
   * Tärkeätä tietää
   * Oleellista lukijalle ?
 
+## Sidosryhmät ja asiakkaat
+
+### Sidosryhmäkartta
+![](https://camo.githubusercontent.com/f3005420d9aaded834e99eb6286583943854e53c/68747470733a2f2f7777772e6c7563696463686172742e636f6d2f7075626c69635365676d656e74732f766965772f63313137623033362d663936372d343162332d396135352d3138616636383164396532352f696d6167652e706e67)
+
+### Sidosryhmät
+
+* Terrabox Oy, kilpailija
+* Kalervi Pokka, osakas
+* Pet Hotel Jkl, yritysasiakas
+* Turboplastic Oyj, valmistaja
+
+### Asiakasprofiilit
+<!-- linkit -->
+* Jarno Purnu (linkki)  
+* Sad Frog (linkki)  
+* Simo Selin (linkki)
+* Eliisa Avanto (linkki)
+* Jamppa K. Ukka (linkki)
+* Maija Laatikka (linkki)
+
 ## Tärkeimmät asiakaspolut 
 
 ###Käyttöönotto

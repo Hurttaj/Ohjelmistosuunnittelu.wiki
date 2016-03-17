@@ -1,6 +1,6 @@
 ## Pet Capsulen vaatimusmäärittely
 
-Versio 0.1.0.1
+Versio 0.1.0.2
 
 ### Materiaalin luokittelu
 

@@ -78,17 +78,13 @@ Tämän dokumentin omistaa Oyj PetCapsule AB.
 
 ### Pet Capsulen käyttöönotto
 
-![](https://www.lucidchart.com/publicSegments/view/7c0ead61-b315-4338-91ed-f8d0790b9ad4/image.png)
+![]()
 
 [Selitys.](https://github.com/Hurttaj/Ohjelmistosuunnittelu/wiki/UseCase1)
 
-![](https://www.lucidchart.com/publicSegments/view/341352ca-ae33-4fe4-90c4-689864808583/image.png)
-
 [Selitys](https://github.com/Hurttaj/Ohjelmistosuunnittelu/wiki/UseCase2)
 
-#### Poikkeukset
-
-![](https://www.lucidchart.com/publicSegments/view/ec888495-2aab-415e-97eb-477073d5331a/image.png)
+#### Käyttöönottovirheen korjaaminen
 
 [Selitys.](https://github.com/Hurttaj/Ohjelmistosuunnittelu/wiki/UseCaseVirhe)
 

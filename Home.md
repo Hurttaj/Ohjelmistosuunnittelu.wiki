@@ -10,6 +10,18 @@ Tämä dokumentti on julkinen.
 
 Tämän dokumentin omistaa Oyj PetCapsule AB.
 
+## Sisältö
+
+Sisällysluettelo ?
+
+
+## Johdatus
+
+  * Mikä on tämän dokumentin tehtävä? 
+  * Mihin se liittyy ? 
+  * Tärkeätä tietää
+  * Oleellista lukijalle ?
+
 ## Tärkeimmät asiakaspolut 
 
 ###Käyttöönotto

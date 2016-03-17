@@ -12,8 +12,9 @@ Tämän dokumentin omistaa Oyj PetCapsule AB.
 
 ## Sisältö
 
-Sisällysluettelo ?
-
+1. [Asiakaspolut](https://github.com/Hurttaj/Ohjelmistosuunnittelu/wiki#t%C3%A4rkeimm%C3%A4t-asiakaspolut)  
+2. [Ominaisuudet](https://github.com/Hurttaj/Ohjelmistosuunnittelu/wiki#t%C3%A4rkeimm%C3%A4t-piirteetominaisuudet-features)  
+3. [Käyttötapaukset](https://github.com/Hurttaj/Ohjelmistosuunnittelu/wiki#k%C3%A4ytt%C3%B6tapaukset)
 
 ## Johdatus
 

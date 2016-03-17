@@ -1,6 +1,6 @@
 ## Pet Capsulen vaatimusmäärittely
 
-Versio 0.1.0.2
+Versio 0.1.0.1
 
 ### Materiaalin luokittelu
 
@@ -19,10 +19,7 @@ Tämän dokumentin omistaa Oyj PetCapsule AB.
 
 ## Johdatus
 
-  * Mikä on tämän dokumentin tehtävä? 
-  * Mihin se liittyy ? 
-  * Tärkeätä tietää
-  * Oleellista lukijalle ?
+Tämä dokumentti on PetCapsulen vaatimusmäärittely. PetCapsule on 
 
 ## Tärkeimmät asiakaspolut 
 
@@ -97,8 +94,6 @@ Tämän dokumentin omistaa Oyj PetCapsule AB.
 [PetCapsulen Käyttöönotto](https://github.com/Hurttaj/Ohjelmistosuunnittelu/wiki/UC-01)
 
 [PetCapsule palveluun rekisteröityminen](https://github.com/Hurttaj/Ohjelmistosuunnittelu/wiki/UC-02)
-
-#### Käyttöönottovirheen korjaaminen
 
 [Käyttöönottovirheen korjaaminen](https://github.com/Hurttaj/Ohjelmistosuunnittelu/wiki/UC-03)
 

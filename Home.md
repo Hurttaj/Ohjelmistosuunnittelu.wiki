@@ -1,6 +1,6 @@
 ## Pet Capsulen vaatimusmäärittely
 
-Versio 0.1.0.1
+Versio 0.1.0.2
 
 ### Materiaalin luokittelu
 
@@ -10,10 +10,24 @@ Tämä dokumentti on julkinen.
 
 Tämän dokumentin omistaa Oyj PetCapsule AB.
 
+## Sisältö
+
+1. [Johdatus](https://github.com/Hurttaj/Ohjelmistosuunnittelu/wiki#johdatus)  
+2. [Asiakaspolut](https://github.com/Hurttaj/Ohjelmistosuunnittelu/wiki#t%C3%A4rkeimm%C3%A4t-asiakaspolut)  
+3. [Ominaisuudet](https://github.com/Hurttaj/Ohjelmistosuunnittelu/wiki#t%C3%A4rkeimm%C3%A4t-piirteetominaisuudet-features)  
+4. [Käyttötapaukset](https://github.com/Hurttaj/Ohjelmistosuunnittelu/wiki#k%C3%A4ytt%C3%B6tapaukset)
+
+## Johdatus
+
+  * Mikä on tämän dokumentin tehtävä? 
+  * Mihin se liittyy ? 
+  * Tärkeätä tietää
+  * Oleellista lukijalle ?
+
 ## Tärkeimmät asiakaspolut 
 
 ###Käyttöönotto
-![](https://www.lucidchart.com/publicSegments/view/c1f5bc22-4b61-42fc-ab1a-d69da7d1d437/image.png)
+![](https://www.lucidchart.com/publicSegments/view/b5abf845-97b7-44ff-86eb-ec0014f20590/image.png)
 
 ###Videopuheluyhteyden otto
 ![](http://i.imgur.com/BKbIlbc.png)
@@ -78,19 +92,15 @@ Tämän dokumentin omistaa Oyj PetCapsule AB.
 
 ### Pet Capsulen käyttöönotto
 
-![](https://www.lucidchart.com/publicSegments/view/7c0ead61-b315-4338-91ed-f8d0790b9ad4/image.png)
+![](https://www.lucidchart.com/publicSegments/view/929c1165-70a4-4768-8d2a-617253b31df4/image.png)
 
-[Selitys.](https://github.com/Hurttaj/Ohjelmistosuunnittelu/wiki/UseCase1)
+[PetCapsulen Käyttöönotto](https://github.com/Hurttaj/Ohjelmistosuunnittelu/wiki/UC-01)
 
-![](https://www.lucidchart.com/publicSegments/view/341352ca-ae33-4fe4-90c4-689864808583/image.png)
+[PetCapsule palveluun rekisteröityminen](https://github.com/Hurttaj/Ohjelmistosuunnittelu/wiki/UC-02)
 
-[Selitys](https://github.com/Hurttaj/Ohjelmistosuunnittelu/wiki/UseCase2)
+#### Käyttöönottovirheen korjaaminen
 
-#### Poikkeukset
-
-![](https://www.lucidchart.com/publicSegments/view/ec888495-2aab-415e-97eb-477073d5331a/image.png)
-
-[Selitys.](https://github.com/Hurttaj/Ohjelmistosuunnittelu/wiki/UseCaseVirhe)
+[Käyttöönottovirheen korjaaminen](https://github.com/Hurttaj/Ohjelmistosuunnittelu/wiki/UC-03)
 
 ###Puhelu
 ![](https://www.lucidchart.com/publicSegments/view/35f461c3-9971-4224-b682-5e4ae6c05914/image.png)  

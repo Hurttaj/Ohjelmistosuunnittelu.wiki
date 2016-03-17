@@ -8,3 +8,5 @@ Tässä blueprint videopuhelusta.
 ![](http://i.imgur.com/BKbIlbc.png)
 
 ![](https://www.lucidchart.com/publicSegments/view/b537ef2a-6c28-44dd-9c74-73a0c6b6ee6a/image.png)
+
+Push-testi...

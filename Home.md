@@ -1,6 +1,6 @@
 ## Pet Capsulen vaatimusmäärittely
 
-Versio 0.1.0.2
+Versio 0.1.1.0
 
 ### Materiaalin luokittelu
 
@@ -19,10 +19,7 @@ Tämän dokumentin omistaa Oyj PetCapsule AB.
 
 ## Johdatus
 
-  * Mikä on tämän dokumentin tehtävä? 
-  * Mihin se liittyy ? 
-  * Tärkeätä tietää
-  * Oleellista lukijalle ?
+Tämä dokumentti on PetCapsulen vaatimusmäärittely. PetCapsule on lemmikinomistajille tarkoitettu laite joka mahdollistaa vuorovaikutuksen lemmikkien kanssa ja lemmikkien valvomisen kaukaa, internetin välityksellä. Kapsuli on tarkoitettu sekä kotikäyttöön että käyttöön palvelun kanssa sertifioitujen lemmikkihotellien kanssa.
 
 ## Sidosryhmät ja asiakkaat
 
@@ -118,8 +115,6 @@ Tämän dokumentin omistaa Oyj PetCapsule AB.
 [PetCapsulen Käyttöönotto](https://github.com/Hurttaj/Ohjelmistosuunnittelu/wiki/UC-01)
 
 [PetCapsule palveluun rekisteröityminen](https://github.com/Hurttaj/Ohjelmistosuunnittelu/wiki/UC-02)
-
-#### Käyttöönottovirheen korjaaminen
 
 [Käyttöönottovirheen korjaaminen](https://github.com/Hurttaj/Ohjelmistosuunnittelu/wiki/UC-03)
 

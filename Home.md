@@ -2,8 +2,6 @@
 
 Versio 0.1.1.0
 
-
-
 ### Materiaalin luokittelu
 
 Tämä dokumentti on julkinen.

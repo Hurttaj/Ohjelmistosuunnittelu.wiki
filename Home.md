@@ -13,7 +13,7 @@ Tämän dokumentin omistaa Oyj PetCapsule AB.
 ## Tärkeimmät asiakaspolut 
 
 ###Käyttöönotto
-![](https://www.lucidchart.com/publicSegments/view/c1f5bc22-4b61-42fc-ab1a-d69da7d1d437/image.png)
+![](https://www.lucidchart.com/publicSegments/view/b5abf845-97b7-44ff-86eb-ec0014f20590/image.png)
 
 ###Videopuheluyhteyden otto
 ![](http://i.imgur.com/BKbIlbc.png)

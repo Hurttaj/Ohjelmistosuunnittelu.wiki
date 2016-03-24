@@ -42,6 +42,34 @@ Tämä dokumentti on PetCapsulen vaatimusmäärittely. Sen tarkoituksena on esit
 * Jamppa K. Ukka [(linkki)]
 * Maija Laatikka [(linkki)]
 
+## Palvelun osa-aluejako (Service Domain areas)
+
+Millaisiin osa-alueiseiin voidaan ohjelmisto/palvelu voidaan jakaa.
+
+Onko olemassa erilaisia tuoteversioita eri ympäristöihin, mitä?
+
+  * Työpöytäversio ?
+  * Mobiiliversio ?
+  * Kenttäversio  
+
+ohjelmiston osa-alueita/lohkoja?
+
+  * Hallintapaneeli ?
+  * Tietokanta-palvelut ?
+  * Käyttöliittymät ?
+  * Autentikointi ?
+  * Laskutus ?
+
+## Tärkeimmät asiakaspolut (Customer Journey Maps) valituiden asiakasprofiilien näkökulmasta
+
+  * Tarkennetaan kuvausta tehtävän mukaisesti ?
+
+### Asiakaspolku käytöönotto [asiakasprofiili_1] näkökulmasta
+
+* lorem ipsum
+* Blue Print-kuva ?
+
+
 ## Tärkeimmät asiakaspolut 
 
 ###Käyttöönotto

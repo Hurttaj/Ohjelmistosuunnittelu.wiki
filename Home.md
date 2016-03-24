@@ -42,6 +42,34 @@ Tämä dokumentti on PetCapsulen vaatimusmäärittely. Sen tarkoituksena on esit
 * Jamppa K. Ukka [(linkki)]
 * Maija Laatikka [(linkki)]
 
+## Palvelun osa-aluejako (Service Domain areas)
+
+Palvelu voidaan jakaa laitteeseen, lemmikkihotellipalveluun, ja verkko/pilvipalveluihin. Itse laite on PetCapsule, joka on pääasiallinen tuote. Lemmikkihotellipalvelu on pääosin kolmannen osapuolen tarjoama palvelu jonka kanssa tehdään yhteistyötä. Lisäksi palveluun kuuluu verkkosovellukset, sivustot, ja pilvipalvelut joita käytetään PetCapsulen kanssa.
+
+Onko olemassa erilaisia tuoteversioita eri ympäristöihin, mitä?
+
+PetCapsulea käytetään internetin välityksellä käyttäen verkkosivuja ja applikaatiota jonka saa älypuhelimelle, tabletille, ja PC:lle. Verkkosivut tukevat IE:tä, Firefoxia, Chromea, Safaria ja Operaa.
+
+ohjelmiston osa-alueita/lohkoja?
+
+  * Verkkosivut
+  * PetCapsulen oma näyttöpääte ja hallintalaite
+  * Kirjautuminen
+  * Autentikointi
+  * Verkkopuheluapplikaatio
+  * Laskutus
+  
+
+## Tärkeimmät asiakaspolut (Customer Journey Maps) valituiden asiakasprofiilien näkökulmasta
+
+  * Tarkennetaan kuvausta tehtävän mukaisesti ?
+
+### Asiakaspolku käytöönotto [asiakasprofiili_1] näkökulmasta
+
+* lorem ipsum
+* Blue Print-kuva ?
+
+
 ## Tärkeimmät asiakaspolut 
 
 ###Käyttöönotto

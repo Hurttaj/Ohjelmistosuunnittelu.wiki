@@ -19,7 +19,7 @@ Tämän dokumentin omistaa Oyj PetCapsule AB.
 
 ## Johdatus
 
-Tämä dokumentti on PetCapsulen vaatimusmäärittely. PetCapsule on lemmikinomistajille tarkoitettu laite joka mahdollistaa vuorovaikutuksen lemmikkien kanssa ja lemmikkien valvomisen kaukaa, internetin välityksellä. Kapsuli on tarkoitettu sekä kotikäyttöön että käyttöön palvelun kanssa sertifioitujen lemmikkihotellien kanssa.
+Tämä dokumentti on PetCapsulen vaatimusmäärittely. Sen tarkoituksena on esittää suunnitelma PetCapsulen ominaisuuksista, kehitysprosessista, ja kohderyhmistä. PetCapsule on lemmikinomistajille tarkoitettu laite joka mahdollistaa vuorovaikutuksen lemmikkien kanssa ja lemmikkien valvomisen kaukaa, internetin välityksellä. Kapsuli on tarkoitettu sekä kotikäyttöön että käyttöön palvelun kanssa sertifioitujen lemmikkihotellien kanssa.
 
 ## Sidosryhmät ja asiakkaat
 

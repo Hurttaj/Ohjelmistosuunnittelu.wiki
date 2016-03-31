@@ -36,11 +36,11 @@ Tämä dokumentti on PetCapsulen vaatimusmäärittely. Sen tarkoituksena on esit
 ### Asiakasprofiilit
 <!-- linkit -->
 * Jarno Purnu [(linkki)](Profiili1)  
-* Sad Frog [(linkki)]  
+* Sad Frog [(linkki)](Profiili2)  
 * Simo Selin [(linkki)](Profiili3)
-* Eliisa Avanto [(linkki)]
-* Jamppa K. Ukka [(linkki)]
-* Maija Laatikka [(linkki)]
+* Eliisa Avanto [(linkki)](Profiili4)
+* Jamppa K. Ukka [(linkki)](Profiili5)
+* Maija Laatikka [(linkki)](Profiili6)
 
 ## Palvelun osa-aluejako (Service Domain areas)
 

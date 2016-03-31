@@ -144,5 +144,5 @@ ohjelmiston osa-alueita/lohkoja?
 
 ###Pet Capsule Controlling
 ![Probable Use Cases](https://www.lucidchart.com/publicSegments/view/6d2ec11b-7028-4542-b00c-e663f5fb2ccc/image.png)
-[1. Case: Status Changing(https://github.com/Hurttaj/Ohjelmistosuunnittelu/wiki/UC-07)
-[2. Case: Status Displaying(https://github.com/Hurttaj/Ohjelmistosuunnittelu/wiki/UC-08)
+[1. Case: Status Changing](https://github.com/Hurttaj/Ohjelmistosuunnittelu/wiki/UC-07)
+[2. Case: Status Displaying](https://github.com/Hurttaj/Ohjelmistosuunnittelu/wiki/UC-08)

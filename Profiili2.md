@@ -1,18 +1,17 @@
-##Persoona 2
+# Profiili 2
 
+![](https://openclipart.org/image/300px/svg_to_png/222252/feels.png&disposition=attachment)
 
+* Mauri "Sad Frog" L****n 
 
-Persoona
+* Mauri on 29-vuotias tilastotieteen ja psykologian opiskelija, jonka opinnot ovat jääneet taka-alalle. Elämään on tullut "haastetta" liittymällä osaksi monikansallista "Ases of spaces"-krakkeri ryhmää. Tilatut hyökkäykset kuuluvat Maurin toimenkuvaan.
 
-Olga Tammimäki
-Olga on 36-vuotias toimintaterapia opiskelija. Hän on alanvaihtaja, sillä hän on aikaisemmalta ammatiltaan artesaani, mutta alan töitä on ollut todella vaikea saada. Toisaalta vuodet ovat vierähtäneet lasten kanssa kotona, mutta nyt kun nuorinkin on koulussa, on aika miettiä omaa ammatillista tulevaisuutta. Olga asuu Petäjävedellä omakotitalossa. Hän harrastaa omavarasitaloutta ja pitää eettisyyttä merkittävänä tekijänä. Tammimäen suvulla on maatila, joka on ollut tyhjillään viimeiset 10 vuotta. Tilalle olisi hyvä löytää uutta käyttöä.
+* Arvot: Jos joku maksaa niin tämä poika jaksaa..
 
-Arvo: Avoin etsijä
+### Ryhmä/segmentti:
 
-Ryhmä/segmentti:
+Pet Capsule-palvelun väärinkäyttäjä.
 
-Mahdollinen PetCapsule-yrittäjä
+### Välineet ja vehkeet:
 
-Välineet ja vehkeet:
-
-Googlen käyttö ja dokumenttien kirjoittelu sujuu. Puhelin aplikaatioita tarpeen mukaan.
+I am Avatar!!

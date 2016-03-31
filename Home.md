@@ -128,7 +128,8 @@ ohjelmiston osa-alueita/lohkoja?
   * [Linkki ominaisuuskuvaukseen](https://github.com/Hurttaj/Ohjelmistosuunnittelu/wiki/FT-07)
   * The user must be able to choose or define a period of monitoring report for example: the last hour, January 2016, from 5.1.2016 to 10.1.2016
   * It should be possible to print out the graphs and analysis in PDF format  
-  * It should be possible to make a back up from the stored data on the local storage
+  * It should be possible to make a back up from the stored data on the local storage  
+
 ### FT 08: Capsule Controlling
   * [Linkki ominaisuuskuvaukseen](https://github.com/Hurttaj/Ohjelmistosuunnittelu/wiki/FT-08)
   * The Admin user must be able to control the current condition of the capsule

@@ -141,3 +141,6 @@ ohjelmiston osa-alueita/lohkoja?
 [1. tapaus: Puhelu onnistuu](https://github.com/Hurttaj/Ohjelmistosuunnittelu/wiki/UC-05)   
 [2. tapaus: Puhelu katkeaa](https://github.com/Hurttaj/Ohjelmistosuunnittelu/wiki/UC-06)    
 [3. tapaus: Puheluyhteyttä ei saada](https://github.com/Hurttaj/Ohjelmistosuunnittelu/wiki/UC-04)  
+
+###Pet Capsule Controlling
+![Probable Use Cases](https://www.lucidchart.com/publicSegments/view/6d2ec11b-7028-4542-b00c-e663f5fb2ccc/image.png)

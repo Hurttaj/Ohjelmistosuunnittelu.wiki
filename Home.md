@@ -58,16 +58,6 @@ ohjelmiston osa-alueita/lohkoja?
   * Autentikointi
   * Verkkopuheluapplikaatio
   * Laskutus
-  
-
-## Tärkeimmät asiakaspolut (Customer Journey Maps) valituiden asiakasprofiilien näkökulmasta
-
-  * Tarkennetaan kuvausta tehtävän mukaisesti ?
-
-### Asiakaspolku käytöönotto [asiakasprofiili_1] näkökulmasta
-
-* lorem ipsum
-* Blue Print-kuva ?
 
 
 ## Tärkeimmät asiakaspolut 

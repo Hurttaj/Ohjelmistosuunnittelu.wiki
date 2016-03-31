@@ -124,15 +124,15 @@ ohjelmiston osa-alueita/lohkoja?
   * Etäruokinta-ominaisuuden on oltava helppokäyttöinen
   * Testattaessa käyttäjäpalaute on otettava huomioon mahdollisimman aikaisessa vaiheessa, varsinkin käyttöliittymän osalta  
 
-### FT 07: Capsule Monitoring  
-* [Linkki ominaisuuskuvaukseen](https://github.com/Hurttaj/Ohjelmistosuunnittelu/wiki/FT-07)  
-* 
-### FT 08: Capsule Controlling  
-* [Linkki ominaisuuskuvaukseen](https://github.com/Hurttaj/Ohjelmistosuunnittelu/wiki/FT-08)  
-* 
-### FT 09: Capsule Status Alarm  
-* [Linkki ominaisuuskuvaukseen](https://github.com/Hurttaj/Ohjelmistosuunnittelu/wiki/FT-09)  
-* 
+### FT 07: Capsule Monitoring
+  * [Linkki ominaisuuskuvaukseen](https://github.com/Hurttaj/Ohjelmistosuunnittelu/wiki/FT-07)
+  *  
+### FT 08: Capsule Controlling
+  * [Linkki ominaisuuskuvaukseen](https://github.com/Hurttaj/Ohjelmistosuunnittelu/wiki/FT-08)
+  *  
+### FT 09: Capsule Status Alarm
+  * [Linkki ominaisuuskuvaukseen](https://github.com/Hurttaj/Ohjelmistosuunnittelu/wiki/FT-09)
+  *  
 
 ## Käyttötapaukset
 

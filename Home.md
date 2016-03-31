@@ -8,7 +8,7 @@ Tämä dokumentti on julkinen.
 
 ### Oikeudet
 
-Tämän dokumentin omistaa Oyj PetCapsule AB.
+Tämän dokumentin omistaa Oyj Pet Capsule AB.
 
 ## Sisältö
 
@@ -19,7 +19,7 @@ Tämän dokumentin omistaa Oyj PetCapsule AB.
 
 ## Johdatus
 
-Tämä dokumentti on PetCapsulen vaatimusmäärittely. Sen tarkoituksena on esittää suunnitelma PetCapsulen ominaisuuksista, kehitysprosessista, ja kohderyhmistä. PetCapsule on lemmikinomistajille tarkoitettu laite joka mahdollistaa vuorovaikutuksen lemmikkien kanssa ja lemmikkien valvomisen kaukaa, internetin välityksellä. Kapsuli on tarkoitettu sekä kotikäyttöön että käyttöön palvelun kanssa sertifioitujen lemmikkihotellien kanssa.
+Tämä dokumentti on Pet Capsulen vaatimusmäärittely. Sen tarkoituksena on esittää suunnitelma Pet Capsulen ominaisuuksista, kehitysprosessista, ja kohderyhmistä. Pet Capsule on lemmikinomistajille tarkoitettu laite joka mahdollistaa vuorovaikutuksen lemmikkien kanssa ja lemmikkien valvomisen kaukaa, internetin välityksellä. Pet Capsule on tarkoitettu sekä kotikäyttöön että käyttöön palvelun kanssa sertifioitujen lemmikkihotellien kanssa.
 
 ## Sidosryhmät ja asiakkaat
 
@@ -44,16 +44,16 @@ Tämä dokumentti on PetCapsulen vaatimusmäärittely. Sen tarkoituksena on esit
 
 ## Palvelun osa-aluejako (Service Domain areas)
 
-Palvelu voidaan jakaa laitteeseen, lemmikkihotellipalveluun, ja verkko/pilvipalveluihin. Itse laite on PetCapsule, joka on pääasiallinen tuote. Lemmikkihotellipalvelu on pääosin kolmannen osapuolen tarjoama palvelu jonka kanssa tehdään yhteistyötä. Lisäksi palveluun kuuluu verkkosovellukset, sivustot, ja pilvipalvelut joita käytetään PetCapsulen kanssa.
+Palvelu voidaan jakaa laitteeseen, lemmikkihotellipalveluun, ja verkko/pilvipalveluihin. Itse laite on Pet Capsule, joka on pääasiallinen tuote. Lemmikkihotellipalvelu on pääosin kolmannen osapuolen tarjoama palvelu jonka kanssa tehdään yhteistyötä. Lisäksi palveluun kuuluu verkkosovellukset, sivustot, ja pilvipalvelut joita käytetään Pet Capsulen kanssa.
 
 Onko olemassa erilaisia tuoteversioita eri ympäristöihin, mitä?
 
-PetCapsulea käytetään internetin välityksellä käyttäen verkkosivuja ja applikaatiota jonka saa älypuhelimelle, tabletille, ja PC:lle. Verkkosivut tukevat IE:tä, Firefoxia, Chromea, Safaria ja Operaa.
+Pet Capsulea käytetään internetin välityksellä käyttäen verkkosivuja ja applikaatiota jonka saa älypuhelimelle, tabletille, ja PC:lle. Verkkosivut tukevat IE:tä, Firefoxia, Chromea, Safaria ja Operaa.
 
 ohjelmiston osa-alueita/lohkoja?
 
   * Verkkosivut
-  * PetCapsulen oma näyttöpääte ja hallintalaite
+  * Pet Capsulen oma näyttöpääte ja hallintalaite
   * Kirjautuminen
   * Autentikointi
   * Verkkopuheluapplikaatio
@@ -83,7 +83,7 @@ ohjelmiston osa-alueita/lohkoja?
 ### Näyttöpääte
 
 [Linkki ominaisuuskuvaukseen](https://github.com/Hurttaj/Ohjelmistosuunnittelu/wiki/FT-02)
-  * PetCapsulella on näyttöpääte ja näppäimistö jolla sen voi yhdistää verkkoon
+  * Pet Capsulella on näyttöpääte ja näppäimistö jolla sen voi yhdistää verkkoon
   * Näyttö voi olla täysin tekstipohjainen
 
 ### Verkkoyhteys
@@ -98,17 +98,17 @@ ohjelmiston osa-alueita/lohkoja?
 ### Videopuheluyhteys
 
   * [Linkki ominaisuuskuvaukseen](https://github.com/Hurttaj/Ohjelmistosuunnittelu/wiki/FT-04)
-  * PetCapsuleen on saatava videopuheluyhteys
+  * Pet Capsuleen on saatava videopuheluyhteys
   * Puhelu on voitava katkaista milloin tahansa 
   * Sovelluksen käyttämä mikrofoni on oltava valittavissa; 
   * UI:n elementtien koko on muokattavissa
   * Testattaessa käyttäjäpalaute on otettava huomioon mahdollisimman aikaisessa vaiheessa
   * Testattaessa puheluun liittyvät mahdollistet rajoitteet ja riskit on pyrittävä huomaamaan mahdollisimman aikaisin
 
-### PetCapsulen asukin etäkutsuminen
+### Pet Capsulen asukin etäkutsuminen
 
   * [Linkki ominaisuuskuvaukseen](https://github.com/Hurttaj/Ohjelmistosuunnittelu/wiki/FT-05)
-  * PetCapsulen asukkia voidaan kutsua Capsuleen
+  * Pet Capsulen asukkia voidaan kutsua Capsuleen
   * Käyttäjä näkee ruudulla jatkuvasti "Kutsu asukkia"-painikkeen
   * Kutsumiseen myös käytettävissä oleva näppäinyhdistelmä ei saa olla ristiriidassa käyttöjärjestelmän näppäinyhdistelmien kanssa
   * Testattaessa käyttäjäpalaute on huomioitava mahdollisimman aikaisessa vaiheessa, varsinkin käyttöliittymän suhteen
@@ -116,8 +116,8 @@ ohjelmiston osa-alueita/lohkoja?
 ### Etäruokinta
 
   * [Linkki ominaisuuskuvaukseen](https://github.com/Hurttaj/Ohjelmistosuunnittelu/wiki/FT-06)
-  * PetCapsulen asukkia voidaan etäruokkia
-  * Ruokintalaitetta on voitava käyttää PetCapsule-sovelluksesta
+  * Pet Capsulen asukkia voidaan etäruokkia
+  * Ruokintalaitetta on voitava käyttää Pet Capsule-sovelluksesta
   * Annetun ruoan määrä on oltava säädeltävissä
   * Annetun ruoan määrä on voitava tallentaa
   * Etäruokinta-ominaisuuden on oltava helposti loydettävissä
@@ -130,9 +130,9 @@ ohjelmiston osa-alueita/lohkoja?
 
 ![](https://www.lucidchart.com/publicSegments/view/929c1165-70a4-4768-8d2a-617253b31df4/image.png)
 
-[PetCapsulen Käyttöönotto](https://github.com/Hurttaj/Ohjelmistosuunnittelu/wiki/UC-01)
+[Pet Capsulen Käyttöönotto](https://github.com/Hurttaj/Ohjelmistosuunnittelu/wiki/UC-01)
 
-[PetCapsule palveluun rekisteröityminen](https://github.com/Hurttaj/Ohjelmistosuunnittelu/wiki/UC-02)
+[Pet Capsule palveluun rekisteröityminen](https://github.com/Hurttaj/Ohjelmistosuunnittelu/wiki/UC-02)
 
 [Käyttöönottovirheen korjaaminen](https://github.com/Hurttaj/Ohjelmistosuunnittelu/wiki/UC-03)
 

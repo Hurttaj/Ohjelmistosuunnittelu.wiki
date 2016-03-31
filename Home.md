@@ -126,15 +126,27 @@ ohjelmiston osa-alueita/lohkoja?
 
 ### FT 07: Capsule Monitoring
   * [Linkki ominaisuuskuvaukseen](https://github.com/Hurttaj/Ohjelmistosuunnittelu/wiki/FT-07)
-  *  
-
+  * The user must be able to choose or define a period of monitoring report for example: the last hour, January 2016, from 5.1.2016 to 10.1.2016
+  * It should be possible to print out the graphs and analysis in PDF format  
+  * It should be possible to make a back up from the stored data on the local storage
 ### FT 08: Capsule Controlling
   * [Linkki ominaisuuskuvaukseen](https://github.com/Hurttaj/Ohjelmistosuunnittelu/wiki/FT-08)
-  *  
+  * The Admin user must be able to control the current condition of the capsule
+  * The Admin user must be able to set up rules due to watering and feeding the pet
+  * The Admin user must be able to set up different aspect of feeding for example: Feeding interval and amount of each time feeding
+  * The application must be able to show the temperature in Celsius and Fahrenheit 
+  * The application must be able to calculate the level of water in Liter
+  * The application must be able to calculate the level of food in Kilogram  
+  * It must be possible to do the aspect controlling process with voice command by device microphone
+  * The condition controlling process completed only after change confirmation
+  * The changing should start in the capsule under 10 seconds  
 
 ### FT 09: Capsule Status Alarm
   * [Linkki ominaisuuskuvaukseen](https://github.com/Hurttaj/Ohjelmistosuunnittelu/wiki/FT-09)
-  *  
+  * The user must be able to set up desired rules
+  * The user must be able to add maximum 3 different phone number for phone call and text message alert
+  * The application must be able to make temperature rules in Celsius and Fahrenheit
+  * IT Service Continuity: The system must be able to reconnect and retrieve data for example in case of disruption and incidents  
 
 ## Käyttötapaukset
 

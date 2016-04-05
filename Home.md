@@ -73,20 +73,20 @@ ohjelmiston osa-alueita/lohkoja?
 
 ## Tärkeimmät piirteet/ominaisuudet (Features)
 
-### Verkkosivut
+### FT 01: Verkkosivut
 
 [Linkki ominaisuuskuvaukseen](https://github.com/Hurttaj/Ohjelmistosuunnittelu/wiki/FT-01)
   * Palvelulla on oltava verkkosivut avoimessa verkossa.
   * Verkkosivujen pitää olla luettavia, markkinoida tuotetta tehokkaasti, ja ohjata käyttäjä jonnekin mistä sen voi ostaa.
   * Verkkosivuilla pitää pystyä myös rekisteröidä tuote.
 
-### Näyttöpääte
+### FT 02: Näyttöpääte
 
 [Linkki ominaisuuskuvaukseen](https://github.com/Hurttaj/Ohjelmistosuunnittelu/wiki/FT-02)
   * Pet Capsulella on näyttöpääte ja näppäimistö jolla sen voi yhdistää verkkoon
   * Näyttö voi olla täysin tekstipohjainen
 
-### Verkkoyhteys
+### FT 03: Verkkoyhteys
 
 [Linkki ominaisuuskuvaukseen](https://github.com/Hurttaj/Ohjelmistosuunnittelu/wiki/FT-03)
   * Kuvaus

@@ -95,7 +95,7 @@ ohjelmiston osa-alueita/lohkoja?
   * Prototyyppi näkymä?
   * Testauksessa huomioitavaa
 
-### Videopuheluyhteys
+### FT 04: Videopuheluyhteys
 
   * [Linkki ominaisuuskuvaukseen](https://github.com/Hurttaj/Ohjelmistosuunnittelu/wiki/FT-04)
   * Pet Capsuleen on saatava videopuheluyhteys
@@ -105,7 +105,7 @@ ohjelmiston osa-alueita/lohkoja?
   * Testattaessa käyttäjäpalaute on otettava huomioon mahdollisimman aikaisessa vaiheessa
   * Testattaessa puheluun liittyvät mahdollistet rajoitteet ja riskit on pyrittävä huomaamaan mahdollisimman aikaisin
 
-### Pet Capsulen asukin etäkutsuminen
+### FT 05: Pet Capsulen asukin etäkutsuminen
 
   * [Linkki ominaisuuskuvaukseen](https://github.com/Hurttaj/Ohjelmistosuunnittelu/wiki/FT-05)
   * Pet Capsulen asukkia voidaan kutsua Capsuleen
@@ -113,7 +113,7 @@ ohjelmiston osa-alueita/lohkoja?
   * Kutsumiseen myös käytettävissä oleva näppäinyhdistelmä ei saa olla ristiriidassa käyttöjärjestelmän näppäinyhdistelmien kanssa
   * Testattaessa käyttäjäpalaute on huomioitava mahdollisimman aikaisessa vaiheessa, varsinkin käyttöliittymän suhteen
 
-### Etäruokinta
+### FT 06: Etäruokinta
 
   * [Linkki ominaisuuskuvaukseen](https://github.com/Hurttaj/Ohjelmistosuunnittelu/wiki/FT-06)
   * Pet Capsulen asukkia voidaan etäruokkia

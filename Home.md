@@ -99,30 +99,22 @@ ohjelmiston osa-alueita/lohkoja?
 
   * [Linkki ominaisuuskuvaukseen](https://github.com/Hurttaj/Ohjelmistosuunnittelu/wiki/FT-04)
   * Pet Capsuleen on saatava videopuheluyhteys
-  * Puhelu on voitava katkaista milloin tahansa 
-  * Sovelluksen käyttämä mikrofoni on oltava valittavissa; 
+  * Puhelu on voitava katkaista milloin tahansa   
   * UI:n elementtien koko on muokattavissa
-  * Testattaessa käyttäjäpalaute on otettava huomioon mahdollisimman aikaisessa vaiheessa
-  * Testattaessa puheluun liittyvät mahdollistet rajoitteet ja riskit on pyrittävä huomaamaan mahdollisimman aikaisin
 
 ### FT 05: Pet Capsulen asukin etäkutsuminen
 
   * [Linkki ominaisuuskuvaukseen](https://github.com/Hurttaj/Ohjelmistosuunnittelu/wiki/FT-05)
   * Pet Capsulen asukkia voidaan kutsua Capsuleen
   * Käyttäjä näkee ruudulla jatkuvasti "Kutsu asukkia"-painikkeen
-  * Kutsumiseen myös käytettävissä oleva näppäinyhdistelmä ei saa olla ristiriidassa käyttöjärjestelmän näppäinyhdistelmien kanssa
-  * Testattaessa käyttäjäpalaute on huomioitava mahdollisimman aikaisessa vaiheessa, varsinkin käyttöliittymän suhteen
+  * Kutsumisen voi myös sitoa näppäinyhdistelmään
 
 ### FT 06: Etäruokinta
 
   * [Linkki ominaisuuskuvaukseen](https://github.com/Hurttaj/Ohjelmistosuunnittelu/wiki/FT-06)
   * Pet Capsulen asukkia voidaan etäruokkia
   * Ruokintalaitetta on voitava käyttää Pet Capsule-sovelluksesta
-  * Annetun ruoan määrä on oltava säädeltävissä
-  * Annetun ruoan määrä on voitava tallentaa
-  * Etäruokinta-ominaisuuden on oltava helposti loydettävissä
-  * Etäruokinta-ominaisuuden on oltava helppokäyttöinen
-  * Testattaessa käyttäjäpalaute on otettava huomioon mahdollisimman aikaisessa vaiheessa, varsinkin käyttöliittymän osalta  
+  * Annetun ruoan määrä on oltava säädeltävissä  
 
 ### FT 07: Capsule Monitoring
   * [Linkki ominaisuuskuvaukseen](https://github.com/Hurttaj/Ohjelmistosuunnittelu/wiki/FT-07)
